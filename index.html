@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riyad Bank — Competitive Branch Network Intelligence · Riyadh</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗺️</text></svg>">
+<link rel="stylesheet" href="assets/vendor/leaflet.css">
+<link rel="stylesheet" href="assets/vendor/MarkerCluster.css">
+<link rel="stylesheet" href="assets/styles.css?v=20260723c">
+</head>
+<body>
+<div id="app">
+
+  <!-- ═══════════════ SIDEBAR ═══════════════ -->
+  <aside id="sidebar">
+    <header id="brand">
+      <div id="brand-mark">RB</div>
+      <div>
+        <h1>Branch Network Intelligence</h1>
+        <p>Riyadh City · Competitive Coverage Platform</p>
+      </div>
+      <button id="collapse-btn" title="Collapse panel">⟨</button>
+    </header>
+
+    <!-- bank layer chips (always visible) -->
+    <div id="bank-chips">
+      <button class="bank-chip on" data-bank="riyad"><span class="dot"></span>Riyad Bank <b>–</b></button>
+      <button class="bank-chip on" data-bank="rajhi"><span class="dot"></span>Al Rajhi <b>–</b></button>
+      <button class="bank-chip on" data-bank="snb"><span class="dot"></span>SNB <b>–</b></button>
+      <button class="bank-chip on" data-bank="alinma"><span class="dot"></span>Alinma <b>–</b></button>
+      <button class="bank-chip on" data-bank="sab"><span class="dot"></span>SAB <b>–</b></button>
+      <button class="bank-chip on" data-bank="bsf"><span class="dot"></span>BSF <b>–</b></button>
+    </div>
+
+    <nav id="tabs">
+      <button class="tab on" data-tab="overview">Overview</button>
+      <button class="tab" data-tab="explore">Explore</button>
+      <button class="tab" data-tab="analysis">Analysis</button>
+      <button class="tab" data-tab="top10">Top 10</button>
+    </nav>
+
+    <!-- ── OVERVIEW ── -->
+    <section class="panel on" id="panel-overview">
+      <div id="kpis"></div>
+      <div class="card">
+        <h3>Market footprint — share of validated branches</h3>
+        <div id="share-bar"></div>
+        <div id="share-legend"></div>
+      </div>
+      <div class="card">
+        <h3>Where competitors are present and Riyad Bank is absent</h3>
+        <p class="sub">Top districts by competitor branch count — each is an expansion candidate</p>
+        <div id="gap-chart"></div>
+      </div>
+      <div class="card">
+        <h3>Key insights</h3>
+        <ul id="insights"></ul>
+      </div>
+      <div class="card">
+        <h3>District watchlists</h3>
+        <div class="watch-block"><h4 id="wl-white-h"></h4><div class="chips" id="wl-white"></div></div>
+        <div class="watch-block"><h4 id="wl-unbanked-h"></h4><div class="chips" id="wl-unbanked"></div></div>
+        <div class="watch-block"><h4 id="wl-hot-h"></h4><div class="chips" id="wl-hot"></div></div>
+        <div class="watch-block"><h4 id="wl-strong-h"></h4><div class="chips" id="wl-strong"></div></div>
+      </div>
+      <div class="card foot-note">
+        <button class="linklike" id="open-method">Data sources &amp; validation methodology</button>
+      </div>
+    </section>
+
+    <!-- ── EXPLORE ── -->
+    <section class="panel" id="panel-explore">
+      <div class="card">
+        <h3>Executive search</h3>
+        <input id="search" type="search" placeholder="Branch, district, street, code, bank, or 24.71, 46.68 …" autocomplete="off">
+        <div id="search-results"></div>
+      </div>
+      <div class="card">
+        <h3>Smart filters</h3>
+        <label class="fl">District / neighborhood
+          <select id="f-district"><option value="">All districts</option></select>
+        </label>
+        <label class="fl">Branch status / type
+          <select id="f-status">
+            <option value="">All branches</option>
+            <option value="Regular">Conventional (Riyad Bank “Regular”)</option>
+            <option value="Islamic">Islamic banking (Riyad Bank)</option>
+            <option value="ladies">With ladies section / ladies branch</option>
+            <option value="ex-Samba">SNB — ex-Samba network</option>
+            <option value="special">Special zones (airport · campus · rail)</option>
+          </select>
+        </label>
+        <div class="fl">Proximity filter
+          <div class="row">
+            <button id="prox-btn" class="btn">📍 Pick point on map</button>
+            <select id="prox-radius">
+              <option value="1">1 km</option><option value="2" selected>2 km</option>
+              <option value="3">3 km</option><option value="5">5 km</option><option value="10">10 km</option>
+            </select>
+          </div>
+          <p class="sub" id="prox-state">Inactive — all branches shown.</p>
+        </div>
+        <button class="btn ghost" id="reset-filters">Reset all filters</button>
+      </div>
+      <div class="card" id="selected-card" hidden>
+        <h3>Branch intelligence</h3>
+        <div id="selected-body"></div>
+      </div>
+    </section>
+
+    <!-- ── ANALYSIS ── -->
+    <section class="panel" id="panel-analysis">
+      <div class="card">
+        <h3>Coverage radius</h3>
+        <p class="sub">Service-area circles around every visible branch</p>
+        <div class="row">
+          <select id="cov-bank">
+            <option value="">Off</option>
+            <option value="riyad">Riyad Bank</option>
+            <option value="rajhi">Al Rajhi</option>
+            <option value="snb">SNB</option>
+            <option value="alinma">Alinma</option>
+            <option value="sab">SAB</option>
+            <option value="bsf">BSF</option>
+            <option value="all">All six banks</option>
+          </select>
+          <select id="cov-radius">
+            <option value="0.5">500 m</option><option value="1">1 km</option>
+            <option value="2" selected>2 km</option><option value="3">3 km</option>
+            <option value="5">5 km</option><option value="10">10 km</option>
+          </select>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Strategic grid — white space &amp; market gaps</h3>
+        <p class="sub">City scanned in ~700 m cells against the service radius</p>
+        <label class="ck"><input type="checkbox" id="g-white"> <span class="sw sw-white"></span>White space — competitors present, <b>no Riyad Bank</b></label>
+        <label class="ck"><input type="checkbox" id="g-gap"> <span class="sw sw-gap"></span>Market gap — <b>no bank at all</b> (underserved)</label>
+        <label class="ck"><input type="checkbox" id="g-adv"> <span class="sw sw-adv"></span>Riyad advantage — only Riyad Bank present</label>
+        <div class="row" style="margin-top:8px">
+          <span class="lbl">Service radius</span>
+          <select id="g-radius">
+            <option value="0.5">500 m</option><option value="1">1 km</option>
+            <option value="1.5" selected>1.5 km</option><option value="2">2 km</option>
+            <option value="3">3 km</option><option value="5">5 km</option>
+          </select>
+        </div>
+        <p class="sub" id="g-stats"></p>
+      </div>
+      <div class="card">
+        <h3>Competitive density heat map</h3>
+        <label class="ck"><input type="checkbox" id="heat-on"> Show heat map (all banks)</label>
+        <div id="heat-legend" hidden>
+          <div class="heat-ramp"></div>
+          <div class="heat-lbls"><span>No competition</span><span>Low</span><span>Medium</span><span>High</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>District choropleth</h3>
+        <select id="choro">
+          <option value="">District borders only</option>
+          <option value="class" selected>Strategic classification</option>
+          <option value="comp">Competitor intensity</option>
+          <option value="share">Riyad Bank share</option>
+        </select>
+        <div id="choro-legend"></div>
+      </div>
+    </section>
+
+    <!-- ── TOP 10 ── -->
+    <section class="panel" id="panel-top10">
+      <div class="card">
+        <h3>Recommendation engine — where to open next</h3>
+        <p class="sub">Districts ranked by competitor-validated demand, coverage
+        gap and network fit. Population data is not published at district level —
+        competitor presence is used as the demand proxy (see methodology).</p>
+      </div>
+      <div id="recs"></div>
+      <div class="card">
+        <h3>Fully unbanked districts</h3>
+        <p class="sub">No branch of any of the six tracked banks — greenfield markets, best served once adjacent white-space anchors open</p>
+        <div class="chips" id="unbanked-list"></div>
+      </div>
+      <div class="card row">
+        <button class="btn" id="exp-rec">⬇ Recommendations CSV</button>
+        <button class="btn" id="exp-br">⬇ Branches CSV</button>
+        <button class="btn" id="print-btn">🖨 Executive brief</button>
+      </div>
+    </section>
+  </aside>
+
+  <button id="expand-btn" title="Expand panel" hidden>⟩</button>
+
+  <!-- ═══════════════ MAP ═══════════════ -->
+  <main id="mapwrap">
+    <div id="map"></div>
+    <div id="map-topbar">
+      <select id="basemap">
+        <option value="light" selected>Light basemap</option>
+        <option value="dark">Dark basemap</option>
+        <option value="osm">Streets (OSM)</option>
+        <option value="sat">Satellite</option>
+      </select>
+      <label class="ck small"><input type="checkbox" id="cluster-on" checked> Cluster markers</label>
+      <label class="ck small"><input type="checkbox" id="dist-borders" checked> Districts</label>
+    </div>
+    <div id="legend" class="on">
+      <button id="legend-toggle" aria-expanded="true" title="Show / hide the legend">
+        Legend <span class="chev">▼</span>
+      </button>
+      <div id="legend-body">
+        <div class="leg-row"><span class="dot d-riyad"></span>Riyad Bank branch</div>
+        <div class="leg-row"><span class="dot d-rajhi"></span>Al Rajhi branch</div>
+        <div class="leg-row"><span class="dot d-snb"></span>SNB branch</div>
+        <div class="leg-row"><span class="dot d-alinma"></span>Alinma branch</div>
+        <div class="leg-row"><span class="dot d-sab"></span>SAB branch</div>
+        <div class="leg-row"><span class="dot d-bsf"></span>BSF branch</div>
+        <div id="leg-extra"></div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- methodology modal -->
+<div id="modal" hidden>
+  <div id="modal-card">
+    <button id="modal-x">✕</button>
+    <h2>Data sources &amp; validation methodology</h2>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<!-- print-only executive brief -->
+<div id="print-brief" aria-hidden="true"></div>
+
+<script src="assets/vendor/leaflet.js"></script>
+<script src="assets/vendor/leaflet.markercluster.js"></script>
+<script src="assets/vendor/leaflet-heat.js"></script>
+<script src="data/districts.js?v=20260722"></script>
+<script src="data/branches.js?v=20260723b"></script>
+<script src="assets/app.js?v=20260723m"></script>
+</body>
+</html>

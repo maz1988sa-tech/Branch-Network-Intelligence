@@ -1,0 +1,317 @@
+﻿id,bank,name,name_ar,conf,opened_min,opened_max,evidence
+0,riyad,Al Andlos,فرع الاندلس,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+1,riyad,Al Aqiik,العقيق,bounded,2004-07,2009-09,2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html | 2010-06 ✓ AboutUs/Branches.html | 2010-07 ✓ AboutUs/Branches.html | 2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004
+2,riyad,Al Azziziah,فرع العزيزية,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+3,riyad,Al Badeea'a,فرع البديعة,bounded,2004-07,2009-09,2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html | 2010-06 ✓ AboutUs/Branches.html | 2010-07 ✓ AboutUs/Branches.html | 2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004
+4,riyad,AL Hamara,فرع الحمراء,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+5,riyad,Al Hassa St.,فرع شارع الاحساء,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+6,riyad,Al Hejaz Road,طريق الحجاز,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+7,riyad,Al Mohammediah,فرع المحمدية,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+8,riyad,Al Mooroj,فرع المروج,bounded,2004-07,2009-09,2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html | 2010-06 ✓ AboutUs/Branches.html | 2010-07 ✓ AboutUs/Branches.html | 2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004
+9,riyad,Al Mrwah,فرع المروة,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+10,riyad,Al Nahda,فرع النهضة,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+11,riyad,Al Narjes,فرع النرجس,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+12,riyad,Western Naseem,فرع النسيم الغربي,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+13,riyad,Eastern Naseem,فرع النسيم الشرقي,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+14,riyad,Al Raaid,فرع الرائد,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+15,riyad,Al Rabie,فرع الربيع,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+16,riyad,Al Rabwa,فرع الربوة,bounded,2004-07,2009-09,2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html | 2010-06 ✓ AboutUs/Branches.html | 2010-07 ✓ AboutUs/Branches.html | 2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004
+17,riyad,Al Saada,فرع السعادة,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+18,riyad,Al Swaidi,فرع السويدي,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+19,riyad,Al Waha,فرع الواحة,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+20,riyad,Al- Rawdah,فرع الروضة,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+21,riyad,Al-Batha,فرع البطحاء,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+22,riyad,Al-Malaz Branch (Jareer),فرع الملز شارع جرير,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+23,riyad,Al-Mansorah District,فرع المنصورة,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+24,riyad,Al-Morabba,فرع المربع,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+25,riyad,Al-Munsiyah,فرع المونسية,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html | 2010-04 ✗ AboutUs/Branches.html | 2010-05 ✗ AboutUs/Branches.html
+26,riyad,Al-Nozha,فرع النزهة,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html | 2010-04 ✗ AboutUs/Branches.html | 2010-05 ✗ AboutUs/Branches.html
+27,riyad,Al-Olaya Branch,فرع العليا,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+28,riyad,Al-Quds,فرع القدس,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+29,riyad,Al-Rawabi,فرع الروابي,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+30,riyad,Al-Rayann,فرع الريان,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+31,riyad,Al-Rimal,فرع الرمال,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html | 2010-04 ✗ AboutUs/Branches.html | 2010-05 ✗ AboutUs/Branches.html
+32,riyad,Al-Shefa,فرع حي الشفا,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+33,riyad,Al-Sulemaniyah,فرع السليمانية,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+34,riyad,Al-Takhassosi,فرع التخصصي,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+35,riyad,Al-Worod,فرع حي الورود,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+36,riyad,AlNada,فرع الندى,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+37,riyad,Almasif,فرع المصيف,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+38,riyad,Duhrat Al Badeah,فرع ظهرة البديعة,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+39,riyad,Ergah,فرع عرقة,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+40,riyad,Kuress road,فرع طريق خريص,bounded,2004-07,2009-09,2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html | 2010-06 ✓ AboutUs/Branches.html | 2010-07 ✓ AboutUs/Branches.html | 2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004
+41,riyad,King Fahd Medical City,فرع مدينة الملك فهد الطبية,bounded,2004-07,2009-09,2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html | 2010-06 ✓ AboutUs/Branches.html | 2010-07 ✓ AboutUs/Branches.html | 2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004
+42,riyad,Laban,فرع لبن,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+43,riyad,Namar,نمار,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+44,riyad,Prince Meshal street,طريق الامير مشعل بن عبدالعزيز,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html | 2010-04 ✗ AboutUs/Branches.html | 2010-05 ✗ AboutUs/Branches.html
+45,riyad,Princess Nora University,جامعة الأميرة نورة,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html | 2010-04 ✗ AboutUs/Branches.html | 2010-05 ✗ AboutUs/Branches.html
+46,riyad,Private Banking Center - Olaya Tower,مركز المصرفية الخاصة - ابراج العليا,bounded,2004-07,2009-09,2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html | 2010-06 ✓ AboutUs/Branches.html | 2010-07 ✓ AboutUs/Branches.html | 2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004
+47,riyad,Privte Banking center,مركز المصرفية الخاصة,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+48,riyad,Qurtoba,فرع قرطبة,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+49,riyad,Second Industrial,فرع الصناعية الثانية,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+50,riyad,Sitteen Street,فرع شارع الستين,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html
+51,riyad,South Circular,فرع الدائري الجنوبي,bounded,2010-07,2026-07,2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html
+52,riyad,Trade Finance and SME,تمويل التجارة والشركات الصغيرة والمتوسطة,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html | 2010-04 ✗ AboutUs/Branches.html | 2010-05 ✗ AboutUs/Branches.html
+53,riyad,Uraigah,فرع العريجاء,bounded,2004-07,2009-09,2009-09 ✓ AboutUs/Branches.html | 2009-12 ✓ AboutUs/Branches.html | 2010-04 ✓ AboutUs/Branches.html | 2010-05 ✓ AboutUs/Branches.html | 2010-06 ✓ AboutUs/Branches.html | 2010-07 ✓ AboutUs/Branches.html | 2003-07 ✗ findus.jsp crawl 2003 | 2004-07 ✗ findus.jsp crawl 2004
+54,riyad,Yasmeen,فرع الياسمين,pre,1957-01,2003-07,2003-07 ✓ findus.jsp crawl 2003 | 2004-07 ✓ findus.jsp crawl 2004 | 2009-09 ✗ AboutUs/Branches.html | 2009-12 ✗ AboutUs/Branches.html | 2010-04 ✗ AboutUs/Branches.html | 2010-05 ✗ AboutUs/Branches.html
+55,rajhi,Al-Rawdah Branch,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+56,rajhi,Al-Rafiah Quarter,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+57,rajhi,Sultana Branch,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+58,rajhi,King Khaled Intl Airport,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+59,rajhi,Al-Zahrah Branch-Riyadh,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+60,rajhi,Um Al-Hammam,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+61,rajhi,Al-Rabwa Central,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+62,rajhi,Al-Quds Quarter,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+63,rajhi,Hay Al-Salam Branch,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+64,rajhi,Hay Tuweeq Branch,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+65,rajhi,Al-Sweedy Branch,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+66,rajhi,Ishbelia,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+67,rajhi,Sabic Branch,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+68,rajhi,Hassan Bin Thabit Street,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+69,rajhi,Head Office,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+70,rajhi,Hay Shubar Swedy,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+71,rajhi,Dbab Street,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+72,rajhi,Garnata Riyadh,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+73,rajhi,Jaber Street,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+74,rajhi,Worood Quarter,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+75,rajhi,Aswaq Al-Naseem,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+76,rajhi,Hayyel Fawwaz,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+77,rajhi,Hay Al-Saadah,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+78,rajhi,Irka Branch,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+79,rajhi,King Khalid International Airport - Terminal Five,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+80,rajhi,Al-Sulai Branch,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+81,rajhi,Arafat street,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+82,rajhi,National Guard,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+83,rajhi,SAR Station -Al Riyadh Branch,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+84,rajhi,Central Hospital,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+85,rajhi,King Faisal Specialized Hospital Branch,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+86,rajhi,Hijaz Road Branch,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+87,rajhi,Al-Sanaeyah Branch,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+88,rajhi,Prince Abdulmohsen Street,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+89,rajhi,Hay Al-Khaleg,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+90,rajhi,Al-Rayan Branch,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+91,rajhi,Badr Quarter Branch,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+92,rajhi,Dharat Al-Badeya,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+93,rajhi,Al-Sahafa,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+94,rajhi,King Fahad Quarter,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+95,rajhi,Al-Shifa Branch,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+96,rajhi,Aswaq Al-Shimal,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+97,rajhi,Al-Sulaimaniah,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+98,rajhi,Rabwah Branch,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+99,rajhi,Mushrifa Branch,,pre,1988-01,2001-03,2001-03 ✓ brancheslist.asp | 2001-08 ✓ brancheslist.asp | 2002-08 ✓ brancheslist.asp
+100,rajhi,Hay Alraed Riyadh,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+101,rajhi,Asman Bin Afan Road,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+102,rajhi,Al-Yarmouk Branch,,anchored,2013-07,2013-07,2013-07 ★ press: alrajhi news: yarmouk-district-branch
+103,rajhi,Hai Namar,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+104,rajhi,Prince Muhammad Ibn Saad road,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+105,rajhi,Dhahiat Laban,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+106,rajhi,Al-Rabie Riyadh,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+107,rajhi,Qurtabah Branch,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+108,rajhi,Dira Branch,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+109,rajhi,Hai Al-Qadesia,,bounded,2002-08,2026-07,2001-03 ✗ brancheslist.asp | 2001-08 ✗ brancheslist.asp | 2002-08 ✗ brancheslist.asp
+110,rajhi,Al-Rawdah 2,,bounded,2003-07,2026-07,manual: second Rawdah branch — name collides with the original
+111,snb,AL BATHA MAIN,,unknown,1953-01,2026-07,
+112,snb,AL-Mejdaf,,unknown,1953-01,2026-07,
+113,snb,AL-Monsyah,,unknown,1953-01,2026-07,
+114,snb,AL-Nadwah,,unknown,1953-01,2026-07,
+115,snb,AL-Naseem East,,unknown,1953-01,2026-07,
+116,snb,AL-Silly,,unknown,1953-01,2026-07,
+117,snb,Abdullah Al-Hamdan St. - Al-Sulaimaniyah Dist.,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+118,snb,Al Ahsa St.,,unknown,1953-01,2026-07,
+119,snb,Al Aqeeq,,unknown,1953-01,2026-07,
+120,snb,Al Aziziyah,,unknown,1953-01,2026-07,
+121,snb,Al Fayha'a,,unknown,1953-01,2026-07,
+122,snb,Al Hamra,,unknown,1953-01,2026-07,
+123,snb,Al Hijaz Road,,unknown,1953-01,2026-07,
+124,snb,Al Janadriyyah,,unknown,1953-01,2026-07,
+125,snb,Al Khaleej,,unknown,1953-01,2026-07,
+126,snb,Al Khazan St.,,unknown,1953-01,2026-07,
+127,snb,Al Ma'athar St.,,unknown,1953-01,2026-07,
+128,snb,Al Malaz,,unknown,1953-01,2026-07,
+129,snb,Al Mansoura Dist.,,unknown,1953-01,2026-07,
+130,snb,Al Maseef,,unknown,1953-01,2026-07,
+131,snb,Al Morouj Dist.,,unknown,1953-01,2026-07,
+132,snb,Al Mursalat,,unknown,1953-01,2026-07,
+133,snb,Al Naseem,,unknown,1953-01,2026-07,
+134,snb,Al Nasseriyah,,unknown,1953-01,2026-07,
+135,snb,Al Nuzha Dist.,,unknown,1953-01,2026-07,
+136,snb,Al Olaya,,unknown,1953-01,2026-07,
+137,snb,Al Oraija,,unknown,1953-01,2026-07,
+138,snb,Al Orouba,,unknown,1953-01,2026-07,
+139,snb,Al Qadisiyyah,,unknown,1953-01,2026-07,
+140,snb,Al Rabee'a Dist.,,unknown,1953-01,2026-07,
+141,snb,Al Rabwah,,unknown,1953-01,2026-07,
+142,snb,Al Rawdah,,unknown,1953-01,2026-07,
+143,snb,Al Rayyan,,unknown,1953-01,2026-07,
+144,snb,Al Rimal Dist.,,unknown,1953-01,2026-07,
+145,snb,Al Sahafa Dist.,,unknown,1953-01,2026-07,
+146,snb,Al Salam Dist.,,unknown,1953-01,2026-07,
+147,snb,Al Shefa,,unknown,1953-01,2026-07,
+148,snb,Al Shemaisy,,unknown,1953-01,2026-07,
+149,snb,Al Suwaidi,,unknown,1953-01,2026-07,
+150,snb,Al Wadi Dist.,,unknown,1953-01,2026-07,
+151,snb,Al Yarmouk Dist.,,unknown,1953-01,2026-07,
+152,snb,Al Yassmin,,unknown,1953-01,2026-07,
+153,snb,Al-Dar Al-Baidah,,unknown,1953-01,2026-07,
+154,snb,Al-Farabi St. - Dimplomatic Quarter,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+155,snb,Al-Madinah Al-Munawarah Rd. - Thahrat Al-Badiah Dist.,,unknown,1953-01,2026-07,
+156,snb,Al-Mahdiah Dist.,,unknown,1953-01,2026-07,
+157,snb,Al-Malqa,,unknown,1953-01,2026-07,
+158,snb,Al-Natheam,,unknown,1953-01,2026-07,
+159,snb,AlArid Dist.Riyadh,,unknown,1953-01,2026-07,
+160,snb,AlRimal AlDhahabi Dist.,,unknown,1953-01,2026-07,
+161,snb,AlSaadah Dist.,,unknown,1953-01,2026-07,
+162,snb,Alazizyah Dist,,unknown,1953-01,2026-07,
+163,snb,Alhazm Dist,,unknown,1953-01,2026-07,
+164,snb,Aysha Bint Abi Bakr St.,,unknown,1953-01,2026-07,
+165,snb,Badr Dist.,,unknown,1953-01,2026-07,
+166,snb,Dhahrat Al Badee'ah,,unknown,1953-01,2026-07,
+167,snb,Dharat Laban,,unknown,1953-01,2026-07,
+168,snb,Ergah,,unknown,1953-01,2026-07,
+169,snb,Gharnatah Mall - Eastern Ring Rd. - Gharnatah Dist.,,unknown,1953-01,2026-07,
+170,snb,Ghernata Dist.,,unknown,1953-01,2026-07,
+171,snb,Hasan Bin Ali AlMunisyah,,unknown,1953-01,2026-07,
+172,snb,Hasan Ibn Al Hussain,,unknown,1953-01,2026-07,
+173,snb,Hassan Bin Thabit St. - Al-Naseem Dist.,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+174,snb,Hijratlaban,,unknown,1953-01,2026-07,
+175,snb,Industrial Estate,,unknown,1953-01,2026-07,
+176,snb,Ishbiliyah Dist.,,unknown,1953-01,2026-07,
+177,snb,Khalid Ibn Al Waleed,,unknown,1953-01,2026-07,
+178,snb,King Abdulaziz Rd. - Al-Malaz Dist.,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+179,snb,King Abdulaziz Road,,unknown,1953-01,2026-07,
+180,snb,King Abdullah Financial Dist.,,unknown,1953-01,2026-07,
+181,snb,King Abdullah Rd. - Al-Worood Dist.,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+182,snb,King Fahad Rd. - Al-Nakheel Dist.,,unknown,1953-01,2026-07,
+183,snb,King Fahd Dist.,,unknown,1953-01,2026-07,
+184,snb,King Khalid Airport Terminal 5 – Riyadh,,unknown,1953-01,2026-07,
+185,snb,King Saud University - Al-Nakheel Dist.,,unknown,1953-01,2026-07,
+186,snb,Military Hospital,,unknown,1953-01,2026-07,
+187,snb,Ministry of Defence - Al-Malaz Dist.,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+188,snb,Northern Ring Rd. - Al-Taaown Dist.,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+189,snb,Olaya Main Rd. - Olaya Dist.,,unknown,1953-01,2026-07,
+190,snb,Old Airport Road,,unknown,1953-01,2026-07,
+191,snb,Omar Bin Abdulaziz Rd. - Al-Malaz Dist.,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+192,snb,Onaizah St. - Al-Rayyan Dist.,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+193,snb,Pr.Meshal Ibn Abdulaziz Rd,,unknown,1953-01,2026-07,
+194,snb,Prince Abdul Mohsen St.,,unknown,1953-01,2026-07,
+195,snb,Prince Naif,,unknown,1953-01,2026-07,
+196,snb,Prince Sattam Bin Abdulaziz St. - Al-Badiah Dist.,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+197,snb,Qadisiyah,,unknown,1953-01,2026-07,
+198,snb,Qurtoba Dist.,,unknown,1953-01,2026-07,
+199,snb,Security Forces Hospital,,unknown,1953-01,2026-07,
+200,snb,Shifa St. Dhahrat Laban Dist. - Riyadh,,unknown,1953-01,2026-07,
+201,snb,Takhassusi,,unknown,1953-01,2026-07,
+202,snb,Tuwaiq,,unknown,1953-01,2026-07,
+203,snb,Tuwaiq Dist.,,unknown,1953-01,2026-07,
+204,snb,University Boulevard,,unknown,1953-01,2026-07,
+205,snb,West Al Nasseem,,unknown,1953-01,2026-07,
+206,snb,Al-Hasan Bin Ali St. - Al-Rawdah Dist. (Ladies),,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+207,snb,King Saud University - Al-Nakheel Dist. (Ladies),,unknown,1953-01,2026-07,
+208,snb,West Ring Rd. - Al-Badiah Dist. (Ladies),,unknown,1953-01,2026-07,
+209,snb,AL YARMOUK BRANCH,,unknown,1953-01,2026-07,
+210,snb,Al Dar Al Bayda,,unknown,1953-01,2026-07,
+211,snb,Al Fawaz Branch,,unknown,1953-01,2026-07,
+212,snb,Al Mahdiyah Branch,,unknown,1953-01,2026-07,
+213,snb,Al Nahda Dist.-Riyadh,,unknown,1953-01,2026-07,
+214,snb,Al Narjes,,unknown,1953-01,2026-07,
+215,snb,Al Qadesia BR,,unknown,1953-01,2026-07,
+216,snb,Al Shifa Branch,,unknown,1953-01,2026-07,
+217,snb,Alkhaldyah Branch,,unknown,1953-01,2026-07,
+218,snb,Dahrat Badia BR,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+219,snb,Gurnata Branch,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+220,snb,KSU BR,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+221,snb,King Abdullah Financial Dis,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+222,snb,Okaz Branch,,unknown,1953-01,2026-07,
+223,snb,Othman bin Affan Road Branch,,unknown,1953-01,2026-07,
+224,snb,West Ring Road BR,,bounded,1953-01,2021-04,2021-04 ✓ carried Samba brand at merger
+225,snb,West Suwidy Branch,,unknown,1953-01,2026-07,
+226,alinma,Al Amal — Batha,حي العمل (البطحاء,pre,2009-06,2022-11,2022-11 ✓ wps List addMarker (partial) | 2023-01 ✓ wps List addMarker (partial) | 2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full) | 2023-10 ✓ wps List addMarker (partial)
+227,alinma,Al Aziziyah,العزيزية,pre,2009-06,2022-11,2022-11 ✓ wps List addMarker (partial) | 2023-01 ✓ wps List addMarker (partial) | 2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full) | 2023-10 ✓ wps List addMarker (partial)
+228,alinma,Al Dirah,الديرة,bounded,2009-06,2023-02,2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full)
+229,alinma,Al Farouk,الفاروق,pre,2009-06,2022-11,2022-11 ✓ wps List addMarker (partial) | 2023-01 ✓ wps List addMarker (partial) | 2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full) | 2023-10 ✓ wps List addMarker (partial)
+230,alinma,Al Ghadeer,الغدير,bounded,2009-06,2023-03,2023-03 ✓ wps List addMarker (full)
+231,alinma,Al Malaz,الملز,pre,2009-06,2022-11,2022-11 ✓ wps List addMarker (partial) | 2023-01 ✓ wps List addMarker (partial) | 2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full) | 2023-10 ✓ wps List addMarker (partial)
+232,alinma,Al Murabba,المربع,bounded,2009-06,2023-02,2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full)
+233,alinma,Al Muruj,المروج,bounded,2009-06,2023-02,2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full)
+234,alinma,Al Nada,حي الندى,bounded,2009-06,2023-03,2023-03 ✓ wps List addMarker (full)
+235,alinma,Al Nahda,النهضة,bounded,2009-06,2023-03,2023-03 ✓ wps List addMarker (full)
+236,alinma,Al Naseem,النسيم,bounded,2009-06,2023-03,2023-03 ✓ wps List addMarker (full)
+237,alinma,Al Nuzha,النزهة,bounded,2009-06,2023-02,2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full)
+238,alinma,Al Qadisiyah,حي القاديسية,bounded,2023-03,2026-07,2023-03 ✗ wps List addMarker (full)
+239,alinma,Al Rabwah,الربوة,pre,2009-06,2022-11,2022-11 ✓ wps List addMarker (partial) | 2023-01 ✓ wps List addMarker (partial) | 2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full) | 2023-10 ✓ wps List addMarker (partial)
+240,alinma,Al Rawabi,الروابي,pre,2009-06,2022-11,2022-11 ✓ wps List addMarker (partial) | 2023-01 ✓ wps List addMarker (partial) | 2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full) | 2023-10 ✓ wps List addMarker (partial)
+241,alinma,Al Rawdah,الروضة,bounded,2009-06,2023-02,2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full)
+242,alinma,Al Rayyan,الريان,pre,2009-06,2022-11,2022-11 ✓ wps List addMarker (partial) | 2023-01 ✓ wps List addMarker (partial) | 2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full) | 2023-10 ✓ wps List addMarker (partial)
+243,alinma,Al Shifa,حي الشفاء,bounded,2009-06,2023-02,2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full)
+244,alinma,Al Shifa — Dirab Rd,حي الشفاء - طريق ديراب,bounded,2009-06,2023-02,2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full)
+245,alinma,Al Suwaidi,السويدي,pre,2009-06,2022-11,2022-11 ✓ wps List addMarker (partial) | 2023-01 ✓ wps List addMarker (partial) | 2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full) | 2023-10 ✓ wps List addMarker (partial)
+246,alinma,Al Yarmuk,اليرموك,bounded,2009-06,2023-03,2023-03 ✓ wps List addMarker (full)
+247,alinma,Al Yasmin,الياسمين,pre,2009-06,2022-11,2022-11 ✓ wps List addMarker (partial) | 2023-01 ✓ wps List addMarker (partial) | 2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full) | 2023-10 ✓ wps List addMarker (partial)
+248,alinma,Dhahrat Al Badiah,ظهرة البديعة,pre,2009-06,2022-11,2022-11 ✓ wps List addMarker (partial) | 2023-01 ✓ wps List addMarker (partial) | 2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full) | 2023-10 ✓ wps List addMarker (partial)
+249,alinma,Dhahrat Laban,ظهرة لبن,pre,2009-06,2022-11,2022-11 ✓ wps List addMarker (partial) | 2023-01 ✓ wps List addMarker (partial) | 2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full) | 2023-10 ✓ wps List addMarker (partial)
+250,alinma,Digital City,المدينة الرقمية,pre,2009-06,2022-11,2022-11 ✓ wps List addMarker (partial) | 2023-01 ✓ wps List addMarker (partial) | 2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full) | 2023-10 ✓ wps List addMarker (partial)
+251,alinma,Head Office Main Branch,الإدارة العامة,pre,2009-06,2022-11,2022-11 ✓ wps List addMarker (partial) | 2023-01 ✓ wps List addMarker (partial) | 2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full) | 2023-10 ✓ wps List addMarker (partial)
+252,alinma,Hittin,حطين,pre,2009-06,2022-11,2022-11 ✓ wps List addMarker (partial) | 2023-01 ✓ wps List addMarker (partial) | 2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full) | 2023-10 ✓ wps List addMarker (partial)
+253,alinma,Industrial City,حي المدينة الصناعية,bounded,2009-06,2023-03,2023-03 ✓ wps List addMarker (full)
+254,alinma,King Faisal District,حي الملك فيصل,bounded,2009-06,2023-02,2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full)
+255,alinma,Qurtubah,قرطبة,bounded,2009-06,2023-02,2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full)
+256,alinma,Tahlia St,طريق الأمير محمد بن عبدالعزيز ( التحلية,bounded,2009-06,2023-03,2023-03 ✓ wps List addMarker (full)
+257,alinma,Takhassusi,التخصصي,bounded,2009-06,2023-02,2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full)
+258,alinma,West Suwaidi,السويدي الغربي,bounded,2009-06,2023-02,2023-02 ✓ wps List addMarker (partial) | 2023-03 ✓ wps List addMarker (full)
+259,sab,ALGHOROUB,طريق نجم الدين الايوبي - الغروب,bounded,2003-12,2026-07,2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed) | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+260,sab,Al Ahssa,شارع الاحساء,bounded,2003-12,2026-07,2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed) | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+261,sab,Al Badia,ظهرة البديعة,pre,1978-01,2001-10,2001-10 ✓ Alawwal CentralRegion.htm | 2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-04 ✓ Alawwal location_branches_central_region.htm | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+262,sab,Al Dar Al Bayda,الدار البيضاء,bounded,2003-12,2026-07,2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed) | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+263,sab,Al Faisaliah,الفصيلية,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+264,sab,Al Ghadeer,الغدير,bounded,2003-12,2026-07,2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed) | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+265,sab,Al Hamra,الحمراء,bounded,2003-12,2026-07,2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed) | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+266,sab,Al Khaleej,الخليج,bounded,2003-12,2026-07,2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed) | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+267,sab,Al Maather,المعذر,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✓ SABB Annual Report 2002 branches PDF | 2003-12 ✓ SABB Annual Report 2003 branches PDF
+268,sab,Al Malqa,الصحافة,bounded,2003-12,2026-07,2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed) | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+269,sab,Al Nakheel,النخيل,anchored,2013-09,2013-09,2013-09 ★ SHB press: Nakheel new branch
+270,sab,Al Nuzha,النزهة,bounded,2003-12,2026-07,2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed) | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+271,sab,Al Rabwa,الربوة,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+272,sab,Al Rawabi,الروابي,bounded,2003-12,2026-07,2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed) | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+273,sab,Al Rawdah,الروضه,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+274,sab,Al Shifa,الشفا,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+275,sab,Al Tahlya,التحلية,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✓ SABB Annual Report 2002 branches PDF | 2003-12 ✓ SABB Annual Report 2003 branches PDF
+276,sab,Al Takhasosi,التخصصي,pre,1978-01,2001-10,2001-10 ✓ Alawwal CentralRegion.htm | 2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-04 ✓ Alawwal location_branches_central_region.htm | 2002-12 ✓ SABB Annual Report 2002 branches PDF | 2003-12 ✓ SABB Annual Report 2003 branches PDF
+277,sab,Al Thager Plaza,الثغر,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✓ SABB Annual Report 2002 branches PDF | 2003-12 ✓ SABB Annual Report 2003 branches PDF
+278,sab,AlTawoun,التعاون,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✓ SABB Annual Report 2002 branches PDF | 2003-12 ✓ SABB Annual Report 2003 branches PDF
+279,sab,Business Gate Light,بوابة الاعمال,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✓ SABB Annual Report 2002 branches PDF | 2003-12 ✓ SABB Annual Report 2003 branches PDF
+280,sab,Dhabab,شارع الضباب,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+281,sab,Diplomatic Branch - Al Safarat,الحي الدبلوماسي,pre,1978-01,2001-10,2001-10 ✓ Alawwal CentralRegion.htm | 2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-04 ✓ Alawwal location_branches_central_region.htm | 2002-12 ✓ SABB Annual Report 2002 branches PDF | 2003-12 ✓ SABB Annual Report 2003 branches PDF
+282,sab,Habib Lite,مستشفى الحبيب التخصصي,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✓ SABB Annual Report 2002 branches PDF | 2003-12 ✓ SABB Annual Report 2003 branches PDF
+283,sab,Ishbilya,اشبيليه,anchored,2014-04,2014-04,2014-04 ★ SHB press: new Ishbilia branch
+284,sab,KAFD lite,مدينة الملك عبدالله المالية,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✓ SABB Annual Report 2002 branches PDF | 2003-12 ✓ SABB Annual Report 2003 branches PDF
+285,sab,Olaya,العليا,pre,1978-01,2001-10,2001-10 ✓ Alawwal CentralRegion.htm | 2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-04 ✓ Alawwal location_branches_central_region.htm | 2002-12 ✓ SABB Annual Report 2002 branches PDF | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+286,sab,Olisha,عليشة,anchored,2011-11,2011-11,2011-11 ★ SHB press: inaugurates Olisha branch (Islamic)
+287,sab,Rabwa,الربوة طريق عنيزه,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+288,sab,Riyadh Digital,المدينة الرقمية,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✓ SABB Annual Report 2002 branches PDF | 2003-12 ✓ SABB Annual Report 2003 branches PDF
+289,sab,Riyadh Super,العليا طريق الملك عبدالله,bounded,1978-01,2001-12,2001-12 ✓ SABB Annual Report 2001 branches PDF | 2002-12 ✓ SABB Annual Report 2002 branches PDF | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+290,sab,Sakany,سكني,bounded,2003-12,2026-07,2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed) | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+291,sab,Sawidi,السويدي,bounded,2003-12,2026-07,2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed) | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+292,sab,Waroud,الورود,pre,1978-01,2001-10,2001-10 ✓ Alawwal CentralRegion.htm | 2002-04 ✓ Alawwal location_branches_central_region.htm | 2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed) | 2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed) | 2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)
+293,bsf,Al Hamra,,pre,1977-01,2010-07,2010-07 ✓ ourbranches select | 2011-12 ✓ ourbranches select | 2012-02 ✓ ourbranches select | 2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select
+294,bsf,Al Khaleej (I),,pre,1977-01,2010-07,2010-07 ✓ ourbranches select | 2011-12 ✓ ourbranches select | 2012-02 ✓ ourbranches select | 2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select
+295,bsf,Al Maather,,pre,1977-01,2010-07,2010-07 ✓ ourbranches select | 2011-12 ✓ ourbranches select | 2012-02 ✓ ourbranches select | 2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select
+296,bsf,Al Nakheel,,pre,1977-01,2010-07,2010-07 ✓ ourbranches select | 2011-12 ✓ ourbranches select | 2012-02 ✓ ourbranches select | 2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select
+297,bsf,Al Rayyan,,pre,1977-01,2010-07,2010-07 ✓ ourbranches select | 2011-12 ✓ ourbranches select | 2012-02 ✓ ourbranches select | 2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select
+298,bsf,Al Sahafa,,pre,1977-01,2010-07,2010-07 ✓ ourbranches select | 2011-12 ✓ ourbranches select | 2012-02 ✓ ourbranches select | 2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select
+299,bsf,Al Shifa,,pre,1977-01,2010-07,2010-07 ✓ ourbranches select | 2011-12 ✓ ourbranches select | 2012-02 ✓ ourbranches select | 2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select
+300,bsf,Al Ta'awon,,bounded,2018-03,2026-07,2010-07 ✗ ourbranches select | 2011-12 ✗ ourbranches select | 2012-02 ✗ ourbranches select | 2014-11 ✗ ourbranches select
+301,bsf,Al Wadi,,anchored,2012-02,2014-11,2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select | 2016-07 ✓ ourbranches select | 2016-08 ✓ ourbranches select | 2016-10 ✓ ourbranches select | 2010-07 ✗ ourbranches select | 2011-12 ✗ ourbranches select | 2012-02 ✗ ourbranches select
+302,bsf,Al Waha,,pre,1977-01,2010-07,2010-07 ✓ ourbranches select | 2011-12 ✓ ourbranches select | 2012-02 ✓ ourbranches select | 2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select
+303,bsf,AlSuweidi (I),,bounded,2018-03,2026-07,2010-07 ✗ ourbranches select | 2011-12 ✗ ourbranches select | 2012-02 ✗ ourbranches select | 2014-11 ✗ ourbranches select
+304,bsf,AlYarmouk,,bounded,2018-03,2026-07,2010-07 ✗ ourbranches select | 2011-12 ✗ ourbranches select | 2012-02 ✗ ourbranches select | 2014-11 ✗ ourbranches select
+305,bsf,Badia,,pre,1977-01,2010-07,2010-07 ✓ ourbranches select | 2011-12 ✓ ourbranches select | 2012-02 ✓ ourbranches select | 2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select
+306,bsf,Ghadeer,,pre,1977-01,2010-07,2010-07 ✓ ourbranches select | 2011-12 ✓ ourbranches select | 2012-02 ✓ ourbranches select | 2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select
+307,bsf,Hitten Smart Branch,,bounded,2018-03,2026-07,2010-07 ✗ ourbranches select | 2011-12 ✗ ourbranches select | 2012-02 ✗ ourbranches select | 2014-11 ✗ ourbranches select
+308,bsf,King Fahad (formerly Euromarche),,bounded,2018-03,2026-07,2010-07 ✗ ourbranches select | 2011-12 ✗ ourbranches select | 2012-02 ✗ ourbranches select | 2014-11 ✗ ourbranches select
+309,bsf,Kingdom Tower Branch,,bounded,2018-03,2026-07,2010-07 ✗ ourbranches select | 2011-12 ✗ ourbranches select | 2012-02 ✗ ourbranches select | 2014-11 ✗ ourbranches select
+310,bsf,Mohammadiah Al Riyadh (former AlRahmania),,pre,1977-01,2010-07,2010-07 ✓ ourbranches select | 2011-12 ✓ ourbranches select | 2012-02 ✓ ourbranches select | 2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select
+311,bsf,Nassim,,bounded,2018-03,2026-07,2010-07 ✗ ourbranches select | 2011-12 ✗ ourbranches select | 2012-02 ✗ ourbranches select | 2014-11 ✗ ourbranches select
+312,bsf,Rabwa,,pre,1977-01,2010-07,2010-07 ✓ ourbranches select | 2011-12 ✓ ourbranches select | 2012-02 ✓ ourbranches select | 2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select
+313,bsf,Rawdah,,pre,1977-01,2010-07,2010-07 ✓ ourbranches select | 2011-12 ✓ ourbranches select | 2012-02 ✓ ourbranches select | 2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select
+314,bsf,Riyadh Main,,pre,1977-01,2010-07,2010-07 ✓ ourbranches select | 2011-12 ✓ ourbranches select | 2012-02 ✓ ourbranches select | 2014-11 ✓ ourbranches select | 2016-05 ✓ ourbranches select | 2016-06 ✓ ourbranches select
+315,bsf,Suleimania,,bounded,2018-03,2026-07,2010-07 ✗ ourbranches select | 2011-12 ✗ ourbranches select | 2012-02 ✗ ourbranches select | 2014-11 ✗ ourbranches select

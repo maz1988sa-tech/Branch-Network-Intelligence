@@ -1,0 +1,2940 @@
+{
+ "0": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "1": {
+  "opened_min": "2004-07",
+  "opened_max": "2009-09",
+  "conf": "bounded",
+  "evidence": [
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html",
+   "2010-06 ✓ AboutUs/Branches.html",
+   "2010-07 ✓ AboutUs/Branches.html",
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004"
+  ]
+ },
+ "2": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "3": {
+  "opened_min": "2004-07",
+  "opened_max": "2009-09",
+  "conf": "bounded",
+  "evidence": [
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html",
+   "2010-06 ✓ AboutUs/Branches.html",
+   "2010-07 ✓ AboutUs/Branches.html",
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004"
+  ]
+ },
+ "4": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "5": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "6": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "7": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "8": {
+  "opened_min": "2004-07",
+  "opened_max": "2009-09",
+  "conf": "bounded",
+  "evidence": [
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html",
+   "2010-06 ✓ AboutUs/Branches.html",
+   "2010-07 ✓ AboutUs/Branches.html",
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004"
+  ]
+ },
+ "9": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "10": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "11": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "12": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "13": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "14": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "15": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "16": {
+  "opened_min": "2004-07",
+  "opened_max": "2009-09",
+  "conf": "bounded",
+  "evidence": [
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html",
+   "2010-06 ✓ AboutUs/Branches.html",
+   "2010-07 ✓ AboutUs/Branches.html",
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004"
+  ]
+ },
+ "17": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "18": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "19": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "20": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "21": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "22": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "23": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "24": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "25": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html",
+   "2010-04 ✗ AboutUs/Branches.html",
+   "2010-05 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "26": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html",
+   "2010-04 ✗ AboutUs/Branches.html",
+   "2010-05 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "27": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "28": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "29": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "30": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "31": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html",
+   "2010-04 ✗ AboutUs/Branches.html",
+   "2010-05 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "32": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "33": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "34": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "35": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "36": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "37": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "38": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "39": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "40": {
+  "opened_min": "2004-07",
+  "opened_max": "2009-09",
+  "conf": "bounded",
+  "evidence": [
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html",
+   "2010-06 ✓ AboutUs/Branches.html",
+   "2010-07 ✓ AboutUs/Branches.html",
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004"
+  ]
+ },
+ "41": {
+  "opened_min": "2004-07",
+  "opened_max": "2009-09",
+  "conf": "bounded",
+  "evidence": [
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html",
+   "2010-06 ✓ AboutUs/Branches.html",
+   "2010-07 ✓ AboutUs/Branches.html",
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004"
+  ]
+ },
+ "42": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "43": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "44": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html",
+   "2010-04 ✗ AboutUs/Branches.html",
+   "2010-05 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "45": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html",
+   "2010-04 ✗ AboutUs/Branches.html",
+   "2010-05 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "46": {
+  "opened_min": "2004-07",
+  "opened_max": "2009-09",
+  "conf": "bounded",
+  "evidence": [
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html",
+   "2010-06 ✓ AboutUs/Branches.html",
+   "2010-07 ✓ AboutUs/Branches.html",
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004"
+  ]
+ },
+ "47": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "48": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "49": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "50": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html"
+  ]
+ },
+ "51": {
+  "opened_min": "2010-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "52": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html",
+   "2010-04 ✗ AboutUs/Branches.html",
+   "2010-05 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "53": {
+  "opened_min": "2004-07",
+  "opened_max": "2009-09",
+  "conf": "bounded",
+  "evidence": [
+   "2009-09 ✓ AboutUs/Branches.html",
+   "2009-12 ✓ AboutUs/Branches.html",
+   "2010-04 ✓ AboutUs/Branches.html",
+   "2010-05 ✓ AboutUs/Branches.html",
+   "2010-06 ✓ AboutUs/Branches.html",
+   "2010-07 ✓ AboutUs/Branches.html",
+   "2003-07 ✗ findus.jsp crawl 2003",
+   "2004-07 ✗ findus.jsp crawl 2004"
+  ]
+ },
+ "54": {
+  "opened_min": "1957-01",
+  "opened_max": "2003-07",
+  "conf": "pre",
+  "evidence": [
+   "2003-07 ✓ findus.jsp crawl 2003",
+   "2004-07 ✓ findus.jsp crawl 2004",
+   "2009-09 ✗ AboutUs/Branches.html",
+   "2009-12 ✗ AboutUs/Branches.html",
+   "2010-04 ✗ AboutUs/Branches.html",
+   "2010-05 ✗ AboutUs/Branches.html"
+  ]
+ },
+ "55": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "56": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "57": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "58": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "59": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "60": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "61": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "62": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "63": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "64": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "65": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "66": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "67": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "68": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "69": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "70": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "71": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "72": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "73": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "74": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "75": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "76": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "77": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "78": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "79": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "80": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "81": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "82": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "83": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "84": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "85": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "86": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "87": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "88": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "89": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "90": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "91": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "92": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "93": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "94": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "95": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "96": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "97": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "98": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "99": {
+  "opened_min": "1988-01",
+  "opened_max": "2001-03",
+  "conf": "pre",
+  "evidence": [
+   "2001-03 ✓ brancheslist.asp",
+   "2001-08 ✓ brancheslist.asp",
+   "2002-08 ✓ brancheslist.asp"
+  ]
+ },
+ "100": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "101": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "102": {
+  "opened_min": "2013-07",
+  "opened_max": "2013-07",
+  "conf": "anchored",
+  "evidence": [
+   "2013-07 ★ press: alrajhi news: yarmouk-district-branch"
+  ]
+ },
+ "103": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "104": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "105": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "106": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "107": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "108": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "109": {
+  "opened_min": "2002-08",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-03 ✗ brancheslist.asp",
+   "2001-08 ✗ brancheslist.asp",
+   "2002-08 ✗ brancheslist.asp"
+  ]
+ },
+ "110": {
+  "opened_min": "2003-07",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "manual: second Rawdah branch — name collides with the original"
+  ]
+ },
+ "111": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "112": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "113": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "114": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "115": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "116": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "117": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "118": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "119": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "120": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "121": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "122": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "123": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "124": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "125": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "126": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "127": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "128": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "129": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "130": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "131": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "132": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "133": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "134": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "135": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "136": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "137": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "138": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "139": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "140": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "141": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "142": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "143": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "144": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "145": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "146": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "147": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "148": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "149": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "150": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "151": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "152": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "153": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "154": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "155": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "156": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "157": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "158": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "159": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "160": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "161": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "162": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "163": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "164": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "165": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "166": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "167": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "168": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "169": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "170": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "171": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "172": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "173": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "174": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "175": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "176": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "177": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "178": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "179": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "180": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "181": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "182": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "183": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "184": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "185": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "186": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "187": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "188": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "189": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "190": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "191": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "192": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "193": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "194": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "195": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "196": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "197": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "198": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "199": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "200": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "201": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "202": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "203": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "204": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "205": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "206": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "207": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "208": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "209": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "210": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "211": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "212": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "213": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "214": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "215": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "216": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "217": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "218": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "219": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "220": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "221": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "222": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "223": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "224": {
+  "opened_min": "1953-01",
+  "opened_max": "2021-04",
+  "conf": "bounded",
+  "evidence": [
+   "2021-04 ✓ carried Samba brand at merger"
+  ]
+ },
+ "225": {
+  "opened_min": "1953-01",
+  "opened_max": "2026-07",
+  "conf": "unknown",
+  "evidence": []
+ },
+ "226": {
+  "opened_min": "2009-06",
+  "opened_max": "2022-11",
+  "conf": "pre",
+  "evidence": [
+   "2022-11 ✓ wps List addMarker (partial)",
+   "2023-01 ✓ wps List addMarker (partial)",
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)",
+   "2023-10 ✓ wps List addMarker (partial)"
+  ]
+ },
+ "227": {
+  "opened_min": "2009-06",
+  "opened_max": "2022-11",
+  "conf": "pre",
+  "evidence": [
+   "2022-11 ✓ wps List addMarker (partial)",
+   "2023-01 ✓ wps List addMarker (partial)",
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)",
+   "2023-10 ✓ wps List addMarker (partial)"
+  ]
+ },
+ "228": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-02",
+  "conf": "bounded",
+  "evidence": [
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "229": {
+  "opened_min": "2009-06",
+  "opened_max": "2022-11",
+  "conf": "pre",
+  "evidence": [
+   "2022-11 ✓ wps List addMarker (partial)",
+   "2023-01 ✓ wps List addMarker (partial)",
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)",
+   "2023-10 ✓ wps List addMarker (partial)"
+  ]
+ },
+ "230": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-03",
+  "conf": "bounded",
+  "evidence": [
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "231": {
+  "opened_min": "2009-06",
+  "opened_max": "2022-11",
+  "conf": "pre",
+  "evidence": [
+   "2022-11 ✓ wps List addMarker (partial)",
+   "2023-01 ✓ wps List addMarker (partial)",
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)",
+   "2023-10 ✓ wps List addMarker (partial)"
+  ]
+ },
+ "232": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-02",
+  "conf": "bounded",
+  "evidence": [
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "233": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-02",
+  "conf": "bounded",
+  "evidence": [
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "234": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-03",
+  "conf": "bounded",
+  "evidence": [
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "235": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-03",
+  "conf": "bounded",
+  "evidence": [
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "236": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-03",
+  "conf": "bounded",
+  "evidence": [
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "237": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-02",
+  "conf": "bounded",
+  "evidence": [
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "238": {
+  "opened_min": "2023-03",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2023-03 ✗ wps List addMarker (full)"
+  ]
+ },
+ "239": {
+  "opened_min": "2009-06",
+  "opened_max": "2022-11",
+  "conf": "pre",
+  "evidence": [
+   "2022-11 ✓ wps List addMarker (partial)",
+   "2023-01 ✓ wps List addMarker (partial)",
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)",
+   "2023-10 ✓ wps List addMarker (partial)"
+  ]
+ },
+ "240": {
+  "opened_min": "2009-06",
+  "opened_max": "2022-11",
+  "conf": "pre",
+  "evidence": [
+   "2022-11 ✓ wps List addMarker (partial)",
+   "2023-01 ✓ wps List addMarker (partial)",
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)",
+   "2023-10 ✓ wps List addMarker (partial)"
+  ]
+ },
+ "241": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-02",
+  "conf": "bounded",
+  "evidence": [
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "242": {
+  "opened_min": "2009-06",
+  "opened_max": "2022-11",
+  "conf": "pre",
+  "evidence": [
+   "2022-11 ✓ wps List addMarker (partial)",
+   "2023-01 ✓ wps List addMarker (partial)",
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)",
+   "2023-10 ✓ wps List addMarker (partial)"
+  ]
+ },
+ "243": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-02",
+  "conf": "bounded",
+  "evidence": [
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "244": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-02",
+  "conf": "bounded",
+  "evidence": [
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "245": {
+  "opened_min": "2009-06",
+  "opened_max": "2022-11",
+  "conf": "pre",
+  "evidence": [
+   "2022-11 ✓ wps List addMarker (partial)",
+   "2023-01 ✓ wps List addMarker (partial)",
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)",
+   "2023-10 ✓ wps List addMarker (partial)"
+  ]
+ },
+ "246": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-03",
+  "conf": "bounded",
+  "evidence": [
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "247": {
+  "opened_min": "2009-06",
+  "opened_max": "2022-11",
+  "conf": "pre",
+  "evidence": [
+   "2022-11 ✓ wps List addMarker (partial)",
+   "2023-01 ✓ wps List addMarker (partial)",
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)",
+   "2023-10 ✓ wps List addMarker (partial)"
+  ]
+ },
+ "248": {
+  "opened_min": "2009-06",
+  "opened_max": "2022-11",
+  "conf": "pre",
+  "evidence": [
+   "2022-11 ✓ wps List addMarker (partial)",
+   "2023-01 ✓ wps List addMarker (partial)",
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)",
+   "2023-10 ✓ wps List addMarker (partial)"
+  ]
+ },
+ "249": {
+  "opened_min": "2009-06",
+  "opened_max": "2022-11",
+  "conf": "pre",
+  "evidence": [
+   "2022-11 ✓ wps List addMarker (partial)",
+   "2023-01 ✓ wps List addMarker (partial)",
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)",
+   "2023-10 ✓ wps List addMarker (partial)"
+  ]
+ },
+ "250": {
+  "opened_min": "2009-06",
+  "opened_max": "2022-11",
+  "conf": "pre",
+  "evidence": [
+   "2022-11 ✓ wps List addMarker (partial)",
+   "2023-01 ✓ wps List addMarker (partial)",
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)",
+   "2023-10 ✓ wps List addMarker (partial)"
+  ]
+ },
+ "251": {
+  "opened_min": "2009-06",
+  "opened_max": "2022-11",
+  "conf": "pre",
+  "evidence": [
+   "2022-11 ✓ wps List addMarker (partial)",
+   "2023-01 ✓ wps List addMarker (partial)",
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)",
+   "2023-10 ✓ wps List addMarker (partial)"
+  ]
+ },
+ "252": {
+  "opened_min": "2009-06",
+  "opened_max": "2022-11",
+  "conf": "pre",
+  "evidence": [
+   "2022-11 ✓ wps List addMarker (partial)",
+   "2023-01 ✓ wps List addMarker (partial)",
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)",
+   "2023-10 ✓ wps List addMarker (partial)"
+  ]
+ },
+ "253": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-03",
+  "conf": "bounded",
+  "evidence": [
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "254": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-02",
+  "conf": "bounded",
+  "evidence": [
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "255": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-02",
+  "conf": "bounded",
+  "evidence": [
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "256": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-03",
+  "conf": "bounded",
+  "evidence": [
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "257": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-02",
+  "conf": "bounded",
+  "evidence": [
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "258": {
+  "opened_min": "2009-06",
+  "opened_max": "2023-02",
+  "conf": "bounded",
+  "evidence": [
+   "2023-02 ✓ wps List addMarker (partial)",
+   "2023-03 ✓ wps List addMarker (full)"
+  ]
+ },
+ "259": {
+  "opened_min": "2003-12",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed)",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "260": {
+  "opened_min": "2003-12",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed)",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "261": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-10",
+  "conf": "pre",
+  "evidence": [
+   "2001-10 ✓ Alawwal CentralRegion.htm",
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-04 ✓ Alawwal location_branches_central_region.htm",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "262": {
+  "opened_min": "2003-12",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed)",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "263": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "264": {
+  "opened_min": "2003-12",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed)",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "265": {
+  "opened_min": "2003-12",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed)",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "266": {
+  "opened_min": "2003-12",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed)",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "267": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✓ SABB Annual Report 2002 branches PDF",
+   "2003-12 ✓ SABB Annual Report 2003 branches PDF"
+  ]
+ },
+ "268": {
+  "opened_min": "2003-12",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed)",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "269": {
+  "opened_min": "2013-09",
+  "opened_max": "2013-09",
+  "conf": "anchored",
+  "evidence": [
+   "2013-09 ★ SHB press: Nakheel new branch"
+  ]
+ },
+ "270": {
+  "opened_min": "2003-12",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed)",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "271": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "272": {
+  "opened_min": "2003-12",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed)",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "273": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "274": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "275": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✓ SABB Annual Report 2002 branches PDF",
+   "2003-12 ✓ SABB Annual Report 2003 branches PDF"
+  ]
+ },
+ "276": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-10",
+  "conf": "pre",
+  "evidence": [
+   "2001-10 ✓ Alawwal CentralRegion.htm",
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-04 ✓ Alawwal location_branches_central_region.htm",
+   "2002-12 ✓ SABB Annual Report 2002 branches PDF",
+   "2003-12 ✓ SABB Annual Report 2003 branches PDF"
+  ]
+ },
+ "277": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✓ SABB Annual Report 2002 branches PDF",
+   "2003-12 ✓ SABB Annual Report 2003 branches PDF"
+  ]
+ },
+ "278": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✓ SABB Annual Report 2002 branches PDF",
+   "2003-12 ✓ SABB Annual Report 2003 branches PDF"
+  ]
+ },
+ "279": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✓ SABB Annual Report 2002 branches PDF",
+   "2003-12 ✓ SABB Annual Report 2003 branches PDF"
+  ]
+ },
+ "280": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "281": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-10",
+  "conf": "pre",
+  "evidence": [
+   "2001-10 ✓ Alawwal CentralRegion.htm",
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-04 ✓ Alawwal location_branches_central_region.htm",
+   "2002-12 ✓ SABB Annual Report 2002 branches PDF",
+   "2003-12 ✓ SABB Annual Report 2003 branches PDF"
+  ]
+ },
+ "282": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✓ SABB Annual Report 2002 branches PDF",
+   "2003-12 ✓ SABB Annual Report 2003 branches PDF"
+  ]
+ },
+ "283": {
+  "opened_min": "2014-04",
+  "opened_max": "2014-04",
+  "conf": "anchored",
+  "evidence": [
+   "2014-04 ★ SHB press: new Ishbilia branch"
+  ]
+ },
+ "284": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✓ SABB Annual Report 2002 branches PDF",
+   "2003-12 ✓ SABB Annual Report 2003 branches PDF"
+  ]
+ },
+ "285": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-10",
+  "conf": "pre",
+  "evidence": [
+   "2001-10 ✓ Alawwal CentralRegion.htm",
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-04 ✓ Alawwal location_branches_central_region.htm",
+   "2002-12 ✓ SABB Annual Report 2002 branches PDF",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "286": {
+  "opened_min": "2011-11",
+  "opened_max": "2011-11",
+  "conf": "anchored",
+  "evidence": [
+   "2011-11 ★ SHB press: inaugurates Olisha branch (Islamic)"
+  ]
+ },
+ "287": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "288": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✓ SABB Annual Report 2002 branches PDF",
+   "2003-12 ✓ SABB Annual Report 2003 branches PDF"
+  ]
+ },
+ "289": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-12",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✓ SABB Annual Report 2001 branches PDF",
+   "2002-12 ✓ SABB Annual Report 2002 branches PDF",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "290": {
+  "opened_min": "2003-12",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed)",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "291": {
+  "opened_min": "2003-12",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed)",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "292": {
+  "opened_min": "1978-01",
+  "opened_max": "2001-10",
+  "conf": "pre",
+  "evidence": [
+   "2001-10 ✓ Alawwal CentralRegion.htm",
+   "2002-04 ✓ Alawwal location_branches_central_region.htm",
+   "2001-12 ✗ SABB Annual Report 2001 branches PDF (SABB heritage assumed)",
+   "2002-12 ✗ SABB Annual Report 2002 branches PDF (SABB heritage assumed)",
+   "2003-12 ✗ SABB Annual Report 2003 branches PDF (SABB heritage assumed)"
+  ]
+ },
+ "293": {
+  "opened_min": "1977-01",
+  "opened_max": "2010-07",
+  "conf": "pre",
+  "evidence": [
+   "2010-07 ✓ ourbranches select",
+   "2011-12 ✓ ourbranches select",
+   "2012-02 ✓ ourbranches select",
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select"
+  ]
+ },
+ "294": {
+  "opened_min": "1977-01",
+  "opened_max": "2010-07",
+  "conf": "pre",
+  "evidence": [
+   "2010-07 ✓ ourbranches select",
+   "2011-12 ✓ ourbranches select",
+   "2012-02 ✓ ourbranches select",
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select"
+  ]
+ },
+ "295": {
+  "opened_min": "1977-01",
+  "opened_max": "2010-07",
+  "conf": "pre",
+  "evidence": [
+   "2010-07 ✓ ourbranches select",
+   "2011-12 ✓ ourbranches select",
+   "2012-02 ✓ ourbranches select",
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select"
+  ]
+ },
+ "296": {
+  "opened_min": "1977-01",
+  "opened_max": "2010-07",
+  "conf": "pre",
+  "evidence": [
+   "2010-07 ✓ ourbranches select",
+   "2011-12 ✓ ourbranches select",
+   "2012-02 ✓ ourbranches select",
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select"
+  ]
+ },
+ "297": {
+  "opened_min": "1977-01",
+  "opened_max": "2010-07",
+  "conf": "pre",
+  "evidence": [
+   "2010-07 ✓ ourbranches select",
+   "2011-12 ✓ ourbranches select",
+   "2012-02 ✓ ourbranches select",
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select"
+  ]
+ },
+ "298": {
+  "opened_min": "1977-01",
+  "opened_max": "2010-07",
+  "conf": "pre",
+  "evidence": [
+   "2010-07 ✓ ourbranches select",
+   "2011-12 ✓ ourbranches select",
+   "2012-02 ✓ ourbranches select",
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select"
+  ]
+ },
+ "299": {
+  "opened_min": "1977-01",
+  "opened_max": "2010-07",
+  "conf": "pre",
+  "evidence": [
+   "2010-07 ✓ ourbranches select",
+   "2011-12 ✓ ourbranches select",
+   "2012-02 ✓ ourbranches select",
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select"
+  ]
+ },
+ "300": {
+  "opened_min": "2018-03",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2010-07 ✗ ourbranches select",
+   "2011-12 ✗ ourbranches select",
+   "2012-02 ✗ ourbranches select",
+   "2014-11 ✗ ourbranches select"
+  ]
+ },
+ "301": {
+  "opened_min": "2012-02",
+  "opened_max": "2014-11",
+  "conf": "anchored",
+  "evidence": [
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select",
+   "2016-07 ✓ ourbranches select",
+   "2016-08 ✓ ourbranches select",
+   "2016-10 ✓ ourbranches select",
+   "2010-07 ✗ ourbranches select",
+   "2011-12 ✗ ourbranches select",
+   "2012-02 ✗ ourbranches select"
+  ]
+ },
+ "302": {
+  "opened_min": "1977-01",
+  "opened_max": "2010-07",
+  "conf": "pre",
+  "evidence": [
+   "2010-07 ✓ ourbranches select",
+   "2011-12 ✓ ourbranches select",
+   "2012-02 ✓ ourbranches select",
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select"
+  ]
+ },
+ "303": {
+  "opened_min": "2018-03",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2010-07 ✗ ourbranches select",
+   "2011-12 ✗ ourbranches select",
+   "2012-02 ✗ ourbranches select",
+   "2014-11 ✗ ourbranches select"
+  ]
+ },
+ "304": {
+  "opened_min": "2018-03",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2010-07 ✗ ourbranches select",
+   "2011-12 ✗ ourbranches select",
+   "2012-02 ✗ ourbranches select",
+   "2014-11 ✗ ourbranches select"
+  ]
+ },
+ "305": {
+  "opened_min": "1977-01",
+  "opened_max": "2010-07",
+  "conf": "pre",
+  "evidence": [
+   "2010-07 ✓ ourbranches select",
+   "2011-12 ✓ ourbranches select",
+   "2012-02 ✓ ourbranches select",
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select"
+  ]
+ },
+ "306": {
+  "opened_min": "1977-01",
+  "opened_max": "2010-07",
+  "conf": "pre",
+  "evidence": [
+   "2010-07 ✓ ourbranches select",
+   "2011-12 ✓ ourbranches select",
+   "2012-02 ✓ ourbranches select",
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select"
+  ]
+ },
+ "307": {
+  "opened_min": "2018-03",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2010-07 ✗ ourbranches select",
+   "2011-12 ✗ ourbranches select",
+   "2012-02 ✗ ourbranches select",
+   "2014-11 ✗ ourbranches select"
+  ]
+ },
+ "308": {
+  "opened_min": "2018-03",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2010-07 ✗ ourbranches select",
+   "2011-12 ✗ ourbranches select",
+   "2012-02 ✗ ourbranches select",
+   "2014-11 ✗ ourbranches select"
+  ]
+ },
+ "309": {
+  "opened_min": "2018-03",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2010-07 ✗ ourbranches select",
+   "2011-12 ✗ ourbranches select",
+   "2012-02 ✗ ourbranches select",
+   "2014-11 ✗ ourbranches select"
+  ]
+ },
+ "310": {
+  "opened_min": "1977-01",
+  "opened_max": "2010-07",
+  "conf": "pre",
+  "evidence": [
+   "2010-07 ✓ ourbranches select",
+   "2011-12 ✓ ourbranches select",
+   "2012-02 ✓ ourbranches select",
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select"
+  ]
+ },
+ "311": {
+  "opened_min": "2018-03",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2010-07 ✗ ourbranches select",
+   "2011-12 ✗ ourbranches select",
+   "2012-02 ✗ ourbranches select",
+   "2014-11 ✗ ourbranches select"
+  ]
+ },
+ "312": {
+  "opened_min": "1977-01",
+  "opened_max": "2010-07",
+  "conf": "pre",
+  "evidence": [
+   "2010-07 ✓ ourbranches select",
+   "2011-12 ✓ ourbranches select",
+   "2012-02 ✓ ourbranches select",
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select"
+  ]
+ },
+ "313": {
+  "opened_min": "1977-01",
+  "opened_max": "2010-07",
+  "conf": "pre",
+  "evidence": [
+   "2010-07 ✓ ourbranches select",
+   "2011-12 ✓ ourbranches select",
+   "2012-02 ✓ ourbranches select",
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select"
+  ]
+ },
+ "314": {
+  "opened_min": "1977-01",
+  "opened_max": "2010-07",
+  "conf": "pre",
+  "evidence": [
+   "2010-07 ✓ ourbranches select",
+   "2011-12 ✓ ourbranches select",
+   "2012-02 ✓ ourbranches select",
+   "2014-11 ✓ ourbranches select",
+   "2016-05 ✓ ourbranches select",
+   "2016-06 ✓ ourbranches select"
+  ]
+ },
+ "315": {
+  "opened_min": "2018-03",
+  "opened_max": "2026-07",
+  "conf": "bounded",
+  "evidence": [
+   "2010-07 ✗ ourbranches select",
+   "2011-12 ✗ ourbranches select",
+   "2012-02 ✗ ourbranches select",
+   "2014-11 ✗ ourbranches select"
+  ]
+ }
+}

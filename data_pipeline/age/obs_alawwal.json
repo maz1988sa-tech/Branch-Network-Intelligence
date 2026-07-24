@@ -1,0 +1,109 @@
+{
+ "rosters": [
+  {
+   "ts": "20011013",
+   "source": "CentralRegion.htm",
+   "complete": true,
+   "kind": "name_en",
+   "items": [
+    {
+     "name_en": "Olaya"
+    },
+    {
+     "name_en": "Malaz"
+    },
+    {
+     "name_en": "Shumaisy"
+    },
+    {
+     "name_en": "Diplomatic Quarters"
+    },
+    {
+     "name_en": "Rayan"
+    },
+    {
+     "name_en": "Badia"
+    },
+    {
+     "name_en": "Waroud"
+    },
+    {
+     "name_en": "Buraidah"
+    },
+    {
+     "name_en": "Tabuk"
+    },
+    {
+     "name_en": "Maseef"
+    },
+    {
+     "name_en": "Takhasussi"
+    },
+    {
+     "name_en": "Olaya Ladies"
+    }
+   ]
+  },
+  {
+   "ts": "20020423",
+   "source": "location_branches_central_region.htm",
+   "complete": true,
+   "kind": "name_en",
+   "items": [
+    {
+     "name_en": "Olaya"
+    },
+    {
+     "name_en": "Malaz"
+    },
+    {
+     "name_en": "Shumaisy"
+    },
+    {
+     "name_en": "Diplomatic Quarters"
+    },
+    {
+     "name_en": "Rayan"
+    },
+    {
+     "name_en": "Badia"
+    },
+    {
+     "name_en": "Waroud"
+    },
+    {
+     "name_en": "Buraidah"
+    },
+    {
+     "name_en": "Tabuk"
+    },
+    {
+     "name_en": "Maseef"
+    },
+    {
+     "name_en": "Takhasussi"
+    },
+    {
+     "name_en": "Olaya Ladies"
+    }
+   ]
+  }
+ ],
+ "anchors": [
+  {
+   "name_en": "Olisha",
+   "date": "2011-11",
+   "note": "SHB press: inaugurates Olisha branch (Islamic)"
+  },
+  {
+   "name_en": "Nakheel",
+   "date": "2013-09",
+   "note": "SHB press: Nakheel new branch"
+  },
+  {
+   "name_en": "Ishbilya",
+   "date": "2014-04",
+   "note": "SHB press: new Ishbilia branch"
+  }
+ ]
+}

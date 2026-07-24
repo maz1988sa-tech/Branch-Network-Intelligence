@@ -1,0 +1,269 @@
+=== DISTRICTS ===
+Riyadh city (city_id=3) districts: 189
+coordinate order check, first vertex: [24.64900056, 46.7248791]
+districts with polygons (KKIA fragment-district excluded): 188, total area 3569 km2
+
+=== RIYAD BANK (official riyadbank.com locator) ===
+nationwide branch records: 254
+in Riyadh bbox after name validation: 58
+
+=== AL RAJHI (official alrajhibank.com.sa locator) ===
+nationwide records: 4682, Type=Branch: 291
+in Riyadh bbox after name validation: 56
+
+=== SNB (official alahli.com locator, GraphQL) ===
+nationwide records: 4826, typed Branches: 1052
+in Riyadh bbox after exclusions: 182
+after dedupe (dual record families + ladies-section merge): 117
+
+=== DISTRICT ASSIGNMENT (point-in-polygon, Riyadh city districts) ===
+   special zone: riyad 'Princess Nora University' -> Princess Nourah University (special zone)
+   special zone: rajhi 'King Khaled Intl Airport' -> King Khalid Int'l Airport (special zone)
+   special zone: rajhi 'King Khalid International Airport - Terminal Five' -> King Khalid Int'l Airport (special zone)
+   special zone: rajhi 'SAR Station -Al Riyadh Branch' -> SAR Rail Station (special zone)
+   special zone: snb 'King Khalid Airport Terminal 5 – Riyadh' -> King Khalid Int'l Airport (special zone)
+FINAL VALIDATED BRANCHES: {'riyad': 55, 'rajhi': 56, 'snb': 115} total=226
+
+=== OSM CROSS-CHECK (independent corroboration within 400 m) ===
+riyad: 12 OSM POIs; 9/55 official branches corroborated by an OSM POI <400m
+rajhi: 25 OSM POIs; 10/56 official branches corroborated by an OSM POI <400m
+snb: 19 OSM POIs; 12/115 official branches corroborated by an OSM POI <400m
+
+=== EXCLUSION LOG (data-quality rules applied) ===
+-- riyad: 3 excluded
+   x Princess Nora University (2)                                       duplicate of 'Princess Nora University'
+   x Al Mozahemiah                                                      outside Riyadh city districts (24.4724,46.2797)
+   x Al-Deriyah                                                         outside Riyadh city districts (24.7521,46.5754)
+-- rajhi: 1 excluded
+   x CA-LAYSEN VALLEY SILAH 3                                           ATM-pattern / remittance name
+-- snb: 129 excluded
+   x Al Hamra br. Atm #1 - RIYADH                                       ATM in title (mis-typed as branch)
+   x AL SAHAFA BRANCH ATM#1 - RIYADH                                    ATM in title (mis-typed as branch)
+   x Quick pay - Al-Batha 1                                             QuickPay remittance center
+   x Quick Pay - 1st industrial                                         QuickPay remittance center
+   x Quick pay - Al-Batha 2                                             QuickPay remittance center
+   x Quick Pay - Al-Yasmeen 2                                           QuickPay remittance center
+   x Quick Pay - Intustrial Area 2 - Senaeyyah                          QuickPay remittance center
+   x Al Deerah - RIYADH - 202                                           temporarily closed
+   x King Abdulaziz Rd. - Khaybar - 217                                 invalid coordinates
+   x Al Salam Mall SSS - RIYADH - 268                                   self-service station
+   x Al Shifa Auto Lease #3 - RIYADH                                    auto-lease center, not a retail branch
+   x KHALID BIN ALWALED ATM # 3 - RIYADH                                ATM in title (mis-typed as branch)
+   x NASERIAH BRANCH ATM #3 - RIYADH                                    ATM in title (mis-typed as branch)
+   x AL GHUBERA BRANCH ATM#3 - RIYADH                                   ATM in title (mis-typed as branch)
+   x AL WADE BRANCH ATM # 3 - RIYADH                                    ATM in title (mis-typed as branch)
+   x Ergah Branch ATM#3 - RIYADH                                        ATM in title (mis-typed as branch)
+   x SSS- AL-SALAM MALL #3 - RIYADH                                     self-service station
+   x ALMUROUJ BRANCH ATM # 3 - RIYADH                                   ATM in title (mis-typed as branch)
+   x ALHASSAN BIN HOSSEIN ATM # 3 - RIYADH                              ATM in title (mis-typed as branch)
+   x AL OROUBA BRANCH ATM # 3 - RIYADH                                  ATM in title (mis-typed as branch)
+   x ALMURSALAT BRANCH ATM # 3 - RIYADH                                 ATM in title (mis-typed as branch)
+   x ALMASIF BR. ATM#3 - RIYADH                                         ATM in title (mis-typed as branch)
+   x KING ABDULAZIZ ROAD ATM #3 - RIYADH                                ATM in title (mis-typed as branch)
+   x ALNUZHA BRANCH ATM # 3 - RIYADH                                    ATM in title (mis-typed as branch)
+   x ALRABI BRANCH ATM # 3 - RIYADH                                     ATM in title (mis-typed as branch)
+   x GURNATAH BRANCH ATM # 3 - RIYADH                                   ATM in title (mis-typed as branch)
+   x ALAHSA ST. ATM #3 - RIYADH                                         ATM in title (mis-typed as branch)
+   x Al-Fawaz Dist. Dirab Rd. - Riyadh - 370                            invalid coordinates
+   x SOUTH BURAIDAH - 376                                               invalid coordinates
+   x Khurais Auto Lease #4 - RIYADH                                     auto-lease center, not a retail branch
+   x Al-Qadisiyah auto lease br#4 - RIYADH                              auto-lease center, not a retail branch
+   x BADR BRANCH Men ATM#4 - RIYADH                                     ATM in title (mis-typed as branch)
+   x AL AQEQ BRANCH ATM#4 - RIYADH                                      ATM in title (mis-typed as branch)
+   x ALNASEEM BR ATM #4 - RIYADH                                        ATM in title (mis-typed as branch)
+   x ZAHRAT ALBADAIA BRANCH ATM #4 - RIYADH                             ATM in title (mis-typed as branch)
+   x Airport Road Branch ATM #4 - RIYADH                                ATM in title (mis-typed as branch)
+   x ALFAIHA BRANCH ATM#4 - RIYADH                                      ATM in title (mis-typed as branch)
+   x Al-Khaldiyah Dist. - Riyadh - 410                                  invalid coordinates
+   x Okaz - Riyadh - 415                                                invalid coordinates
+   x Abha Airport - 457                                                 invalid coordinates
+   x AL HIJAZ BR. ATM #5 - RIYADH                                       ATM in title (mis-typed as branch)
+   x West Sowaidy - Riyadh - 503                                        invalid coordinates
+   x Sales Center – Al-Shifa’a Dist. - Riyadh - 650                     sales center, not a retail branch
+   x Najmat Al-Ahsaa Al-Mumayyaz - 652                                  geocode error (Al-Ahsa branch placed in Riyadh)
+   x Al-Narjas - 775                                                    invalid coordinates
+   x Al Nahda - Riyadh - 872                                            invalid coordinates
+   x Quick Pay - Al Khaleej St.                                         QuickPay remittance center
+   x Quick Pay - Al Dereyyah                                            QuickPay remittance center
+   x Quick Pay - Al-Aziziah                                             QuickPay remittance center
+   x Quick Pay - Al-Naseem - Industrial Dist.                           QuickPay remittance center
+   x Quick Pay - Al-Morouj                                              QuickPay remittance center
+   x Quick pay - Al-Fayhaa                                              QuickPay remittance center
+   x Quick Pay - Al-Aqeeq                                               QuickPay remittance center
+   x Quick Pay - Um Al-Hamam                                            QuickPay remittance center
+   x Quick Pay - Al-Shifa                                               QuickPay remittance center
+   x Quick Pay - Al-Wazarat Dist.                                       QuickPay remittance center
+   x Quick Pay - Al-Rawdha                                              QuickPay remittance center
+   x Quick Pay - Al-Naseem                                              QuickPay remittance center
+   x Quick Pay - Dhahyat Laban                                          QuickPay remittance center
+   x Quick Pay - Mouneseyyah                                            QuickPay remittance center
+   x Quick Pay - Otayqa                                                 QuickPay remittance center
+   x Quick Pay - Shemaisi                                               QuickPay remittance center
+   x Ladies Main - RIYADH - 218                                         duplicate of 'AL-Mejdaf' (0 m)
+   x Olaya Main Rd. - Olaya Dist. (Ladies) - Riyadh - 575               duplicate of 'Olaya Main Rd. - Olaya Dist.' (0 m)
+   x AISHAH Branch#6 - RIYADH                                           duplicate of 'Aysha Bint Abi Bakr St.' (10 m)
+   x AL DIRAIYAH BRANCH #3 - RIYADH                                     duplicate of 'Al Dar'eyah' (105 m)
+   x AL KHAZZAN BRANCH#3 - RIYADH                                       duplicate of 'Al Khazan St.' (27 m)
+   x AL MALAZ BRANCH # 3 - RIYADH                                       duplicate of 'Al Malaz' (0 m)
+   x AL SALAM BRANCH #3 - RIYADH                                        duplicate of 'Al Salam Dist.' (54 m)
+   x AL SAWADI BRANCH #4 - RIYADH                                       duplicate of 'Al Suwaidi' (6 m)
+   x AL SHEMAISY BRANCH # 4 - RIYADH                                    duplicate of 'Al Shemaisy' (13 m)
+   x AL-SHIFA BRANCH #3 - RIYADH                                        duplicate of 'Al Shefa' (24 m)
+   x ALBATHA BRANCH #5 - RIYADH                                         duplicate of 'AL BATHA MAIN' (59 m)
+   x ALDAR AL BAYDA BR. #5 - RIYADH                                     duplicate of 'Alazizyah Dist' (20 m)
+   x ALKHALEEJ BRANCH#4 - RIYADH                                        duplicate of 'Al Khaleej' (7 m)
+   x ALORAIJAA BRANCH #4 - RIYADH                                       duplicate of 'Al Oraija' (48 m)
+   x ALOlaya BRANCH#1 - RIYADH                                          duplicate of 'Al Olaya' (8 m)
+   x ALRABWAH BRANCH #3 - RIYADH                                        duplicate of 'Al Rabwah' (12 m)
+   x Al Azizyah Riyadh  Branch #3 - RIYADH                              duplicate of 'Al Aziziyah' (9 m)
+   x Al Hazem Dist br#5 - RIYADH                                        duplicate of 'Alhazm Dist' (6 m)
+   x Al Maather St. Branch #4 - RIYADH                                  duplicate of 'Al Ma'athar St.' (49 m)
+   x Al Malqa BRANCH#3 - RIYADH                                         duplicate of 'Al-Malqa' (68 m)
+   x Al Mejdaf br #5 - RIYADH                                           duplicate of 'AL-Mejdaf' (12 m)
+   x Al Munisya BRANCH#4 - RIYADH                                       duplicate of 'Hasan Bin Ali AlMunisyah' (18 m)
+   x Al Nadwah Branch #3 - RIYADH                                       duplicate of 'AL-Nadwah' (30 m)
+   x Al Nakheel Branch# 3 - RIYADH                                      duplicate of 'King Fahad Rd. - Al-Nakheel Dist.' (21 m)
+   x Al Naseem Al Gharbi br #3 - RIYADH                                 duplicate of 'West Al Nasseem' (10 m)
+   x Al Qadisyah BR #4 - RIYADH                                         duplicate of 'Qadisiyah' (29 m)
+   x Al Rayyan BRANCH #4 - RIYADH                                       duplicate of 'Al Rayyan' (13 m)
+   x Al Rimal Dist. #1 - RIYADH                                         duplicate of 'Al Rimal Dist.' (25 m)
+   x Al Saadah BR#4 - RIYADH                                            duplicate of 'AlSaadah Dist.' (18 m)
+   x Al Seli Br #3 - RIYADH                                             duplicate of 'AL-Silly' (0 m)
+   x Al-Nazim Dist. Khurais Road #1 - RIYADH                            duplicate of 'Al-Natheam' (15 m)
+   x Al-Takhassusi Branch #6 - RIYADH                                   duplicate of 'Takhassusi' (6 m)
+   x AlYASMEEN BRANCH#3 - RIYADH                                        duplicate of 'Al Yassmin' (30 m)
+   x Alrawdah Branch #5 - RIYADH                                        duplicate of 'Al Rawdah' (5 m)
+   x Badia Men BR#2 (SAMBA) - RIYADH                                    duplicate of 'Prince Sattam Bin Abdulaziz St. - Al-Badiah Dist.' (84 m)
+   x Dharat Laban BR #4 - RIYADH                                        duplicate of 'Dharat Laban' (10 m)
+   x Diplomatic Quarters BR#2 (SAMBA) - RIYADH                          duplicate of 'Al-Farabi St. - Dimplomatic Quarter' (16 m)
+   x Head Office BR#2 (SAMBA) - RIYADH                                  duplicate of 'King Abdulaziz Rd. - Al-Malaz Dist.' (13 m)
+   x Hijrat laban#1 - RIYADH                                            duplicate of 'Hijratlaban' (15 m)
+   x Industrial Zone br#4 - RIYADH                                      duplicate of 'Industrial Estate' (33 m)
+   x Ishbiliyah Br#7 - RIYADH                                           duplicate of 'Ishbiliyah Dist.' (21 m)
+   x Janadriyyah#1 - RIYADH                                             duplicate of 'Al Janadriyyah' (7 m)
+   x King Abdullah Road BR#2 (SAMBA) - RIYADH                           duplicate of 'King Abdullah Rd. - Al-Worood Dist.' (6 m)
+   x King Fahad Dist#3 - RIYADH                                         duplicate of 'King Fahd Dist.' (37 m)
+   x King Khalid Airport Terminal 5 BR #2 - RIYADH                      duplicate of 'King Khalid Airport Terminal 5 – Riyadh' (11 m)
+   x MEZAHMEYAH Branch#4 - MUZAHMEYAH                                   duplicate of 'Al Muzahmia' (9 m)
+   x MILITARY HOSPITAL BRANCH #3 - RIYADH                               duplicate of 'Military Hospital' (263 m)
+   x MODA BR#2 (SAMBA) - RIYADH                                         duplicate of 'Ministry of Defence - Al-Malaz Dist.' (13 m)
+   x MONISIA BRANCH #4 - RIYADH                                         duplicate of 'AL-Monsyah' (9 m)
+   x Malaz BR#2 (SAMBA) - RIYADH                                        duplicate of 'Omar Bin Abdulaziz Rd. - Al-Malaz Dist.' (16 m)
+   x Naseem BR#2 (SAMBA) - RIYADH                                       duplicate of 'Hassan Bin Thabit St. - Al-Naseem Dist.' (4 m)
+   x Nassem Al Sharqi branch #4 - RIYADH                                duplicate of 'AL-Naseem East' (4 m)
+   x North Ring Roads BR#2 (SAMBA) - RIYADH                             duplicate of 'Northern Ring Rd. - Al-Taaown Dist.' (41 m)
+   x Olaya BR#2  - RIYADH                                               duplicate of 'Olaya Main Rd. - Olaya Dist.' (38 m)
+   x P. Naif Center BR#4 - RIYADH                                       duplicate of 'Prince Naif' (14 m)
+   x PRINCE ABDULMOHSEN ST. BR # 3 - RIYADH                             duplicate of 'Prince Abdul Mohsen St.' (16 m)
+   x Qurtoba Br. #4 - RIYADH                                            duplicate of 'Qurtoba Dist.' (14 m)
+   x Rawdah II BR#2 (SAMBA) - RIYADH                                    duplicate of 'Al-Hasan Bin Ali St. - Al-Rawdah Dist. (Ladies)' (43 m)
+   x Rayyan BR#2 (SAMBA) - RIYADH                                       duplicate of 'Onaizah St. - Al-Rayyan Dist.' (68 m)
+   x Security Forces Hospital BR #1 - RIYADH                            duplicate of 'Security Forces Hospital' (24 m)
+   x Shifa Laban BR #4 - RIYADH                                         duplicate of 'Shifa St. Dhahrat Laban Dist. - Riyadh' (0 m)
+   x Tuwiaq BRANCH#3 - RIYADH                                           duplicate of 'Tuwaiq' (17 m)
+   x University Boulevard BR#3 - RIYADH                                 duplicate of 'University Boulevard' (163 m)
+   x Uraija - Twaiq BR #4 - RIYADH                                      duplicate of 'Tuwaiq Dist.' (0 m)
+   x sulaymaniyah BR#2 (SAMBA) - RIYADH                                 duplicate of 'Abdullah Al-Hamdan St. - Al-Sulaimaniyah Dist.' (58 m)
+   x Al Dar'eyah                                                        outside Riyadh city districts (24.7520,46.5765)
+   x Al Muzahmia                                                        outside Riyadh city districts (24.4548,46.2754)
+
+WROTE /Users/maz/Documents/D&P/Competitive Branch Network Intelligence Platform/data/branches.js (226 branches)
+WROTE /Users/maz/Documents/D&P/Competitive Branch Network Intelligence Platform/data/districts.js (188 districts, 5576 vertices)
+
+══════════════════════════════════════════════════════════════════════
+2026-07-22 — ADD ALINMA / SAB / BSF
+══════════════════════════════════════════════════════════════════════
+=== ALINMA (alinma.com official locator API) ===
+raw rows (Riyadh + Diriyah + Kharj lists): 38
+in bbox after parse: 37
+after men/ladies merge: 37
+
+=== BSF (bsf.sa official locator) ===
+nationwide Type=Branch: 82; in Riyadh bbox: 28
+retail branches kept: 23
+
+=== SAB (sab.com official locator JSON) ===
+records: 1230, Category=Branch: 101
+Riyadh retail branches kept: 34
+
+=== district assignment ===
+assigned: 93 (alinma 36, sab 34, bsf 23)
+
+wrote data/branches.js: 319 branches (riyad 55, rajhi 56, snb 115, alinma 36, sab 34, bsf 23)
+
+=== exclusion audit ===
+[alinma] excluded 2:
+   - فرع الخرج (رجال ونساء) :: outside Riyadh bbox (Al Kharj list)
+   - Ad Diriyah :: outside all Riyadh district polygons (24.7525,46.576233)
+[bsf] excluded 5:
+   - CBG Riyadh Main Branch :: Corporate Banking Group office, not retail
+   - Dabbab FC :: corporate finance center (same coords as CBG office)
+   - Olaya BBC :: business banking center, not retail
+   - SME Center | Banque Saudi Fransi :: SME center (side door of Al Taawon branch)
+   - Wealth Management*** :: wealth-management office, not a retail branch
+[sab] excluded 0:
+
+EN-name fallbacks still Arabic: 15 ['الإدارة العامة', 'الديرة', 'الريان', 'الغدير', 'الفاروق', 'المدينة الرقمية', 'المربع', 'المروج', 'النزهة', 'النهضة', 'حطين', 'حي القاديسية', 'حي المدينة الصناعية', 'حي الندى', 'مركز مبيعات الربيع']
+
+══════════════════════════════════════════════════════════════════════
+2026-07-22 — ADD ALINMA / SAB / BSF
+══════════════════════════════════════════════════════════════════════
+=== ALINMA (alinma.com official locator API) ===
+raw rows (Riyadh + Diriyah + Kharj lists): 38
+in bbox after parse: 34
+after men/ladies merge: 34
+
+=== BSF (bsf.sa official locator) ===
+nationwide Type=Branch: 82; in Riyadh bbox: 28
+retail branches kept: 23
+
+=== SAB (sab.com official locator JSON) ===
+records: 1230, Category=Branch: 101
+Riyadh retail branches kept: 34
+
+=== district assignment ===
+assigned: 90 (alinma 33, sab 34, bsf 23)
+
+wrote data/branches.js: 316 branches (riyad 55, rajhi 56, snb 115, alinma 33, sab 34, bsf 23)
+
+=== exclusion audit ===
+[alinma] excluded 5:
+   - مركز المبيعات التخصصي :: sales center, not a retail branch
+   - مركز مبيعات الربيع :: sales center, not a retail branch
+   - مركز مبيعات حي النسيم :: sales center, not a retail branch
+   - فرع الخرج (رجال ونساء) :: outside Riyadh bbox (Al Kharj list)
+   - Ad Diriyah :: outside all Riyadh district polygons (24.7525,46.576233)
+[bsf] excluded 5:
+   - CBG Riyadh Main Branch :: Corporate Banking Group office, not retail
+   - Dabbab FC :: corporate finance center (same coords as CBG office)
+   - Olaya BBC :: business banking center, not retail
+   - SME Center | Banque Saudi Fransi :: SME center (side door of Al Taawon branch)
+   - Wealth Management*** :: wealth-management office, not a retail branch
+[sab] excluded 0:
+
+EN-name fallbacks still Arabic: 0 []
+══════════════════════════════════════════════════════════════════════
+2026-07-23 — BRANCH AGE ESTIMATION (Wayback archival pipeline)
+══════════════════════════════════════════════════════════════════════
+Sources: riyadbank findus.jsp code crawls 2003–05 + AboutUs list 2009–10;
+alrajhibank brancheslist.asp 2001–03 + press anchors 2013; SNB: no NCB-era
+archive (disclosed), ex-Samba tag => pre-2021-04; alinma wps addMarker
+rosters 2022–23 (1 complete) + founding floor 2009-06; alfransi ourbranches
+2010–16 + locator listings 2019–21 + press 2010; SABB AR-2001 branches PDF +
+Alawwal central-region lists 2001–02 + SHB/SABB press anchors 2011–19.
+Matching: codes (riyad), coordinates ≤180 m (alinma), normalized-Arabic stems
+via district lexicon (rajhi/riyad/bsf-ar), EN token+consonant-skeleton (sab/bsf-en).
+conf counts: alinma/bounded: 19, alinma/pre: 14, bsf/anchored: 1, bsf/bounded: 8, bsf/pre: 14, rajhi/bounded: 33, rajhi/pre: 23, riyad/bounded: 24, riyad/pre: 31, sab/bounded: 29, sab/pre: 5, snb/bounded: 16, snb/unknown: 99
+
+══════════════════════════════════════════════════════════════════════
+2026-07-23 — BRANCH AGE ESTIMATION (Wayback archival pipeline)
+══════════════════════════════════════════════════════════════════════
+Sources: riyadbank findus.jsp code crawls 2003–05 + AboutUs list 2009–10;
+alrajhibank brancheslist.asp 2001–03 + press anchors 2013; SNB: no NCB-era
+archive (disclosed), ex-Samba tag => pre-2021-04; alinma wps addMarker
+rosters 2022–23 (1 complete) + founding floor 2009-06; alfransi ourbranches
+2010–16 + locator listings 2019–21 + press 2010; SABB AR-2001 branches PDF +
+Alawwal central-region lists 2001–02 + SHB/SABB press anchors 2011–19.
+Matching: codes (riyad), coordinates ≤180 m (alinma), normalized-Arabic stems
+via district lexicon (rajhi/riyad/bsf-ar), EN token+consonant-skeleton (sab/bsf-en).
+conf counts: alinma/bounded: 19, alinma/pre: 14, bsf/anchored: 1, bsf/bounded: 8, bsf/pre: 14, rajhi/anchored: 1, rajhi/bounded: 32, rajhi/pre: 23, riyad/bounded: 24, riyad/pre: 31, sab/anchored: 3, sab/bounded: 26, sab/pre: 5, snb/bounded: 16, snb/unknown: 99

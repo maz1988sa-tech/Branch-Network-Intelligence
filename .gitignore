@@ -1,0 +1,18 @@
+# ── other client project — NEVER publish ──────────────────────────────
+space-management/
+space-management-department-intake/
+
+# ── internal working notes / harness config ───────────────────────────
+CLAUDE.md
+.claude/
+.DS_Store
+**/.DS_Store
+
+# ── data pipeline: keep scripts + audit outputs, drop heavy raw & cache ─
+data_pipeline/age/cache/
+data_pipeline/*.html
+data_pipeline/*.json
+data_pipeline/*.gz
+data_pipeline/bsf_bundle.js
+data_pipeline/bsf_skwid.js
+data_pipeline/alinma_js/

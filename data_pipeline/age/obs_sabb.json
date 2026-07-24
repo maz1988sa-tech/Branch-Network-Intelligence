@@ -1,0 +1,203 @@
+{
+ "rosters": [
+  {
+   "ts": "20011231",
+   "source": "SABB Annual Report 2001 branches PDF",
+   "complete": true,
+   "kind": "name_en",
+   "items": [
+    {
+     "name_en": "Riyadh"
+    },
+    {
+     "name_en": "Riyadh Main"
+    },
+    {
+     "name_en": "Dabaab"
+    },
+    {
+     "name_en": "Olaya"
+    },
+    {
+     "name_en": "North Olaya"
+    },
+    {
+     "name_en": "Al-Deirah"
+    },
+    {
+     "name_en": "Sinnaiyah"
+    },
+    {
+     "name_en": "Rabwah"
+    },
+    {
+     "name_en": "Dharat Al-Badia"
+    },
+    {
+     "name_en": "Al-Rawdah"
+    },
+    {
+     "name_en": "Al-Suwaidi"
+    },
+    {
+     "name_en": "Al-Suwaidi - Ladies Section"
+    },
+    {
+     "name_en": "Al-Shifa"
+    },
+    {
+     "name_en": "Mohammadiah"
+    },
+    {
+     "name_en": "Al-Nozha"
+    },
+    {
+     "name_en": "Al-Naseem"
+    },
+    {
+     "name_en": "Al-Murabba"
+    },
+    {
+     "name_en": "Shumaisi"
+    },
+    {
+     "name_en": "Al-Faisalyiah"
+    },
+    {
+     "name_en": "Al-Faisalyiah - Ladies Section"
+    },
+    {
+     "name_en": "Al-Kharj"
+    },
+    {
+     "name_en": "Buraidah"
+    },
+    {
+     "name_en": "Onaizah"
+    },
+    {
+     "name_en": "Al-Rass"
+    },
+    {
+     "name_en": "T el"
+    },
+    {
+     "name_en": "Riyadh"
+    },
+    {
+     "name_en": "Main Omer Al-Rass"
+    },
+    {
+     "name_en": "King Fahad Al-Kharj"
+    },
+    {
+     "name_en": "Buraidah"
+    },
+    {
+     "name_en": "T el"
+    }
+   ]
+  },
+  {
+   "ts": "20021231",
+   "source": "SABB Annual Report 2002 branches PDF",
+   "complete": true,
+   "kind": "name_en",
+   "items": [
+    {
+     "name_en": "Riyadh"
+    },
+    {
+     "name_en": "T el"
+    },
+    {
+     "name_en": "T el"
+    },
+    {
+     "name_en": "T el"
+    },
+    {
+     "name_en": "North Olaya"
+    },
+    {
+     "name_en": "P P P Al-Kharj"
+    },
+    {
+     "name_en": "Onaizah"
+    },
+    {
+     "name_en": "T el"
+    },
+    {
+     "name_en": "Al-Rass"
+    },
+    {
+     "name_en": "T el"
+    },
+    {
+     "name_en": "Al-Amanah Islamic Branches"
+    },
+    {
+     "name_en": "Riyadh"
+    },
+    {
+     "name_en": "Buraidah"
+    },
+    {
+     "name_en": "T el"
+    },
+    {
+     "name_en": "Riyadh"
+    },
+    {
+     "name_en": "Abdulaziz Al-Kharj"
+    },
+    {
+     "name_en": "Buraidah"
+    },
+    {
+     "name_en": "Al-Rass"
+    },
+    {
+     "name_en": "King Fahd T el"
+    }
+   ]
+  },
+  {
+   "ts": "20031231",
+   "source": "SABB Annual Report 2003 branches PDF",
+   "complete": true,
+   "kind": "name_en",
+   "items": [
+    {
+     "name_en": "T el"
+    },
+    {
+     "name_en": "T elegram"
+    },
+    {
+     "name_en": "T oll Free Number"
+    },
+    {
+     "name_en": "T el"
+    },
+    {
+     "name_en": "P T el"
+    },
+    {
+     "name_en": "T el"
+    },
+    {
+     "name_en": "Al-Amanah Islamic"
+    }
+   ]
+  }
+ ],
+ "anchors": [
+  {
+   "name_en": "Tahlia",
+   "date": "2019-08",
+   "note": "SABB news: new Tahlia branch"
+  }
+ ]
+}
