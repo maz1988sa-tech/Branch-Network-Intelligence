@@ -16,3 +16,4 @@ data_pipeline/*.gz
 data_pipeline/bsf_bundle.js
 data_pipeline/bsf_skwid.js
 data_pipeline/alinma_js/
+data_pipeline/districts_guide/cache/

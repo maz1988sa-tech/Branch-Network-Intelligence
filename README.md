@@ -104,15 +104,72 @@ Each script's header comments contain the fetch commands (curl / in-page API cal
 for its bank sources — rerun those first to refresh the raw data, then the pipelines
 regenerate `data/branches.js`.
 
+## Riyadh Neighbourhoods Guide — `neighborhoods.html`
+
+A second, standalone page (linked from the platform sidebar) aimed at residents and
+visitors rather than executives: **خريطة أحياء الرياض**, fully Arabic and RTL.
+It reuses the platform's boundaries, vendored Leaflet and CVD-validated palette,
+and shares no state with the branch map — nothing on the branch side changes.
+
+Hover a district to highlight it and read its name; click it for a card with the
+district's **geographic sector** inside Riyadh, **area**, **population data**,
+**major roads**, **metro stations**, **retail and entertainment destinations**,
+**landmarks**, **parks, hospitals, universities, libraries**, **restaurants and
+cafés**, its **neighbouring districts**, and a one-tap **"فتح الحي في خرائط Google"**
+button (`?api=1&query=حي <name>، الرياض، السعودية` — works on phone and desktop,
+no API key). Arabic/English search, a colour key for the five sectors that also
+filters the map, keyboard navigation on every district, and explicit loading /
+no-data / error states.
+
+**Colour = the district's official geographic sector** (وسط · شمال · شرق · غرب · جنوب)
+as classified by the Royal Commission for Riyadh City — never a made-up category.
+
+### Data sources
+
+| Source | Provides | Year |
+|---|---|---|
+| Saudi open district dataset (already in this repo) | 188 district boundaries, names, and the area computed from the full polygon | 2026 |
+| [RCRC open-data portal](https://opendata.rcrc.gov.sa) | official sector per district, 94 metro stations + 6 lines, 633 major intersections → road names, 2,658 commercial and 72 entertainment establishments | 2024–2026 |
+| [RCRC Household & Population Survey 1425H](https://www.rcrc.gov.sa/en/publications/riyadh-population-categorized-by-district-gender-nationality/) | district population, Saudi / non-Saudi split | 1425H / 2004 |
+| OpenStreetMap (ODbL) | hospitals, universities, parks, landmarks and tall buildings, malls, eateries, libraries | 2026 snapshot |
+
+### Population — what is and is not shown
+
+**No authority publishes current district-level population for Riyadh.** GASTAT
+aggregates to governorate level and the RCRC portal carries no district population
+dataset. So the card's "عدد السكان (بيانات حديثة)" field always reads
+**«لا تتوفر بيانات موثوقة حالياً»**. The last official district-level count — the
+RCRC 1425H (2004) survey — is shown *separately*, stamped with its year, extracted
+from the official PDF and reconciled row by row against its own subtotals.
+Where that 2004 figure implies a near-empty district (< 1,000 /km², i.e. the area
+was still undeveloped then), the density field reports it as unavailable rather
+than printing a misleading number. 50 of the 188 districts carry no population
+figure at all. **Nothing is estimated, interpolated or apportioned**, and Google
+Maps is used only to open a location, never as a data source.
+
+### Rebuilding the guide layer
+
+```
+cd data_pipeline/districts_guide
+python3 fetch_rcrc.py     # RCRC Explore API v2.1 -> cache/
+python3 fetch_osm.py      # Overpass (overpass.kumi.systems) -> cache/
+python3 parse_pop.py      # 1425H survey PDF -> cache/pop1425.json (self-validating)
+python3 build.py          # -> ../../data/districts_guide.js + build_report.txt
+```
+
 ## Files
 
 ```
-index.html              the platform (open this)
-assets/app.js           all analytics & UI logic (client-side only)
-assets/styles.css       executive theme (palette CVD-validated, 6-bank)
-assets/vendor/          Leaflet 1.9.4 + markercluster + heat (vendored)
-data/branches.js        316 validated branches (6 banks)
-data/districts.js       188 Riyadh districts (simplified boundaries)
-data_pipeline/          validation pipelines + audit report + raw API pulls
-data_pipeline/age/      branch-age pipeline (Wayback) + ages.json + age_audit.csv
+index.html                    the platform (open this)
+neighborhoods.html            Riyadh Neighbourhoods Guide (Arabic, standalone)
+assets/app.js                 all analytics & UI logic (client-side only)
+assets/styles.css             executive theme (palette CVD-validated, 6-bank)
+assets/neighborhoods.js/.css  the neighbourhoods guide (RTL, same design system)
+assets/vendor/                Leaflet 1.9.4 + markercluster + heat (vendored)
+data/branches.js              316 validated branches (6 banks)
+data/districts.js             188 Riyadh districts (simplified boundaries)
+data/districts_guide.js       generated guide layer — do not hand-edit
+data_pipeline/                validation pipelines + audit report + raw API pulls
+data_pipeline/age/            branch-age pipeline (Wayback) + ages.json + age_audit.csv
+data_pipeline/districts_guide/ neighbourhoods data build + build_report.txt
 ```

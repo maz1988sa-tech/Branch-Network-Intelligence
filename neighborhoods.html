@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>خريطة أحياء الرياض — دليل تفاعلي</title>
+<meta name="description" content="خريطة تفاعلية لأحياء مدينة الرياض: الحدود، النطاق الجغرافي، المساحة، المرافق والخدمات، من مصادر رسمية.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏙️</text></svg>">
+<link rel="stylesheet" href="assets/vendor/leaflet.css">
+<link rel="stylesheet" href="assets/neighborhoods.css?v=20260725c">
+</head>
+<body>
+
+<a class="skip" href="#nb-search">تخطَّ إلى البحث</a>
+
+<div id="nb-app">
+
+  <!-- ═══════════════ اللوحة الجانبية ═══════════════ -->
+  <aside id="nb-side" aria-label="لوحة استكشاف الأحياء">
+    <header id="nb-brand">
+      <div id="nb-mark" aria-hidden="true">حي</div>
+      <div class="nb-titles">
+        <h1>خريطة أحياء الرياض</h1>
+        <p id="nb-sub">دليل تفاعلي لاستكشاف الأحياء ومعرفة موقع كلٍّ منها</p>
+      </div>
+      <button id="nb-close-side" type="button" title="طيّ اللوحة" aria-label="طيّ اللوحة">✕</button>
+    </header>
+
+    <div id="nb-searchbox">
+      <label class="nb-lbl" for="nb-search">ابحث عن حي</label>
+      <input id="nb-search" type="search" autocomplete="off" spellcheck="false"
+             placeholder="اكتب اسم الحي — مثال: النرجس، العليا، Olaya"
+             aria-describedby="nb-search-hint" role="combobox" aria-expanded="false"
+             aria-controls="nb-results" aria-autocomplete="list">
+      <p id="nb-search-hint" class="nb-hint">اكتب بالعربية أو الإنجليزية، ثم اختر من القائمة أو اضغط Enter.</p>
+      <div id="nb-results" role="listbox" aria-label="نتائج البحث"></div>
+    </div>
+
+    <!-- بطاقة الحي -->
+    <section id="nb-card" aria-live="polite" aria-atomic="false" tabindex="-1">
+      <div id="nb-empty" class="nb-state">
+        <div class="nb-state-ico" aria-hidden="true">🗺️</div>
+        <h2>اختر حياً من الخريطة</h2>
+        <p>مرّر المؤشر فوق أي حي ليظهر اسمه، ثم اضغط عليه لعرض بطاقة معلوماته الكاملة —
+           أو ابحث عن اسم الحي من مربع البحث أعلاه.</p>
+        <div id="nb-stats" class="nb-stats"></div>
+      </div>
+    </section>
+
+    <footer id="nb-foot">
+      <button class="nb-link" id="nb-open-sources" type="button">المصادر ومنهجية البيانات</button>
+      <a class="nb-link" href="index.html">منصة ذكاء الفروع ←</a>
+    </footer>
+  </aside>
+
+  <button id="nb-open-side" type="button" hidden aria-label="إظهار اللوحة">☰</button>
+
+  <!-- ═══════════════ الخريطة ═══════════════ -->
+  <main id="nb-mapwrap">
+    <div id="nb-map" role="application" aria-label="خريطة أحياء مدينة الرياض"></div>
+
+    <div id="nb-loading" class="nb-overlay">
+      <div class="nb-spin" aria-hidden="true"></div>
+      <p>جارٍ تحميل بيانات الأحياء…</p>
+    </div>
+    <div id="nb-error" class="nb-overlay" hidden>
+      <div class="nb-state-ico" aria-hidden="true">⚠️</div>
+      <h2>تعذّر تحميل بيانات الأحياء</h2>
+      <p id="nb-error-msg"></p>
+      <button class="nb-btn" onclick="location.reload()" type="button">إعادة المحاولة</button>
+    </div>
+
+    <div id="nb-legend" class="on">
+      <button id="nb-legend-toggle" type="button" aria-expanded="true">
+        <span>مفتاح الخريطة</span><span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div id="nb-legend-body">
+        <p class="nb-leg-note">اللون يدلّ على النطاق الجغرافي للحي داخل الرياض
+          <span class="nb-src">(تصنيف الهيئة الملكية لمدينة الرياض)</span></p>
+        <div id="nb-legend-rows"></div>
+      </div>
+    </div>
+
+    <div id="nb-zoomhint" hidden>قرّب الخريطة لإظهار المزيد من أسماء الأحياء</div>
+  </main>
+</div>
+
+<!-- نافذة المصادر -->
+<div id="nb-modal" hidden role="dialog" aria-modal="true" aria-labelledby="nb-modal-h">
+  <div id="nb-modal-card">
+    <button id="nb-modal-x" type="button" aria-label="إغلاق">✕</button>
+    <h2 id="nb-modal-h">المصادر ومنهجية البيانات</h2>
+    <div id="nb-modal-body"></div>
+  </div>
+</div>
+
+<script src="assets/vendor/leaflet.js"></script>
+<script src="data/districts.js?v=20260722"></script>
+<script src="data/districts_guide.js?v=20260725a"></script>
+<script src="assets/neighborhoods.js?v=20260725g"></script>
+</body>
+</html>

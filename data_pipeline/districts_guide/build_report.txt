@@ -1,0 +1,27 @@
+=== DISTRICTS === 188 loaded from data/districts.js
+area check vs display rings: median dev 0.13%, p95 1.35%, max 13.13%
+total mapped area: 3,569 km2
+=== SOURCES === RCRC commercial 2658 · entertainment 72 · metro stations 94 · lines 6 · intersections 633 · pop-1425 rows 143 · OSM hospital:148 university:73 park:154 landmark:89 tower:63 mall:71 eatery:661 library:27
+=== SECTOR === official RCRC sector for 153/188 districts
+inferred for 35: المدينة الصناعية الثانية→جنوب الرياض · حي المنصورة→وسط الرياض · حي غبيرة→وسط الرياض · حي الرماية→شرق الرياض · حي المنصورية→جنوب الرياض · منتزه سلام→وسط الرياض · حي الدوبية→وسط الرياض · حي القرى→وسط الرياض · حي العريجاء الوسطى→غرب الرياض · حي الوسيطاء→وسط الرياض · حي المعيزلة→شرق الرياض · حي الخزامى→وسط الرياض · جامعة الامام محمد بن سعود الاسلامية→شمال الرياض · حي الدحو→وسط الرياض · حي ام الشعال→جنوب الرياض · حي عريض→جنوب الرياض · حي الرابية→شرق الرياض · حي وادي لبن→غرب الرياض · حي السدرة→جنوب الرياض · حي التضامن→شرق الرياض · مدينة الملك عبدالله للطاقة→غرب الرياض · حي البساتين→شرق الرياض · حي الرحاب→شرق الرياض · حي المجد→شرق الرياض · حي الدانة→شرق الرياض · حي الرسالة→شرق الرياض · حي الخير→شمال الرياض · حي الشعلة→شرق الرياض · حي الراية→شرق الرياض · حي الزهور→شرق الرياض · حي الزاهر→شرق الرياض · حي المرجان→شرق الرياض · حي النخبة→شرق الرياض · حي السحاب→شرق الرياض · حي الوسام→شرق الرياض
+=== POPULATION === 1425H (2004) survey matched to 138/188 districts; 50 carry NO population (mostly districts developed after 2004)
+=== METRO === 94 stations placed; 51 districts contain at least one
+=== ROADS === 143 districts have a named major road within 450 m
+=== COMMERCE === named retail destinations placed in 101 districts (354 records) · entertainment in 38
+=== OSM === placed inside districts: hospital 103 · university 56 · park 137 · landmark 30 · tower 29 · mall 69 · eatery 308 · library 26 · landmark→merged 59
+=== NEIGHBOURS === median 5 per district
+
+WROTE /Users/maz/Documents/D&P/08_Apps/Competitive Branch Network Intelligence Platform/data/districts_guide.js (349 KB)
+=== COVERAGE (districts carrying each field) ===
+  pop           138 / 188
+  roads         143 / 188
+  metro         159 / 188
+  retail        101 / 188
+  fun            38 / 188
+  parks          71 / 188
+  hospitals      61 / 188
+  universities   17 / 188
+  landmarks      33 / 188
+  eats           81 / 188
+  culture        16 / 188
+  osmMalls       46 / 188
